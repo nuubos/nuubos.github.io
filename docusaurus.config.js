@@ -35,6 +35,8 @@ export default {
         {type: 'dropdown', label: "What's new", position: 'left', items: [
           {to: '/docs/Release-Notes', label: 'Stable'},
           {to: '/docs/Nightly-and-RC-Notes', label: 'Nightly and RC'}]},
+        // Never "active": it is a place on the home page, not a page.
+        {to: '/#philosophy', label: 'Philosophy', position: 'left', activeBaseRegex: '^$'},
         {href: github, label: 'GitHub', position: 'right'},
         {href: discord, label: 'Discord', position: 'right'},
       ],

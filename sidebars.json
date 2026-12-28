@@ -343,7 +343,7 @@
         {
           "type": "link",
           "label": "Roadmap",
-          "href": "https://github.com/baf93/nuubOS/blob/main/ROADMAP.md"
+          "href": "https://github.com/nuubos/nuubOS/blob/main/ROADMAP.md"
         },
         {
           "type": "doc",
@@ -358,7 +358,7 @@
         {
           "type": "link",
           "label": "Technical docs",
-          "href": "https://github.com/baf93/nuubOS/blob/main/docs/technical/README.md"
+          "href": "https://github.com/nuubos/nuubOS/blob/main/docs/technical/README.md"
         }
       ]
     }

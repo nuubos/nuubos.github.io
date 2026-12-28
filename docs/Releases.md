@@ -6,7 +6,7 @@ versions: 'all'
 
 Every nuubOS image is on the
 [download page on SourceForge](https://sourceforge.net/projects/nuubos/files/); stable releases are also on the
-[GitHub Releases page](https://github.com/baf93/nuubOS/releases). Installed consoles
+[GitHub Releases page](https://github.com/nuubos/nuubOS/releases). Installed consoles
 update themselves over Wi-Fi: see [Updates](Updates.md).
 
 ## Current release
@@ -22,7 +22,7 @@ Download the file ending in `-anbernic-h700.img.xz` and follow
 [supported device](Supported-Devices.md).
 
 What comes next, and the known bugs of the current release: the
-[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md).
+[Roadmap](https://github.com/nuubos/nuubOS/blob/main/ROADMAP.md).
 
 ## Channels
 

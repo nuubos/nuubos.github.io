@@ -5,7 +5,7 @@ versions: 'all'
 # License
 
 nuubOS is **free and open-source software** under the
-[GNU General Public License, version 3 or later](https://github.com/baf93/nuubOS/blob/main/LICENSE)
+[GNU General Public License, version 3 or later](https://github.com/nuubos/nuubOS/blob/main/LICENSE)
 (GPL-3.0-or-later), from 1.0.0-rc.5 on.
 
 - nuubOS does not include games, BIOS files or any other copyrighted material, and is
@@ -30,7 +30,7 @@ Versions up to 1.0.0-rc.4 were published under the PolyForm Noncommercial Licens
 
 ## Source code and license texts
 
-- nuubOS source: <https://github.com/baf93/nuubOS>.
+- nuubOS source: <https://github.com/nuubos/nuubOS>.
 - Every release includes `legal-info`: the list of all bundled packages with their
   licenses, the license texts, and the source code of the GPL/LGPL components with
   the patches applied (split into parts; join them with
@@ -38,7 +38,7 @@ Versions up to 1.0.0-rc.4 were published under the PolyForm Noncommercial Licens
 - Notices for the Rust and Go libraries are on the console in
   `/usr/share/licenses/`.
 
-Full details: [LICENSING.md](https://github.com/baf93/nuubOS/blob/main/LICENSING.md).
+Full details: [LICENSING.md](https://github.com/nuubos/nuubOS/blob/main/LICENSING.md).
 
 ## Trademarks
 

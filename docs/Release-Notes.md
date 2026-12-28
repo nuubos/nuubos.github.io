@@ -45,4 +45,4 @@ take a photo and share it on your favourite social network or with the
 
 Thank you to everyone who tested the release candidates and reported what they
 found. What comes next: the
-[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md).
+[Roadmap](https://github.com/nuubos/nuubOS/blob/main/ROADMAP.md).

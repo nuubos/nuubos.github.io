@@ -25,7 +25,7 @@ one file.
 | RG SP | `rg-sp` |
 
 Something does not work on yours? Please report it in the
-[issue tracker](https://github.com/baf93/nuubOS/issues) or on
+[issue tracker](https://github.com/nuubos/nuubOS/issues) or on
 [Discord](https://discord.gg/VHfUANfVvX).
 
 ## Which variant do I have?

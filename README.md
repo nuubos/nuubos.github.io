@@ -1,6 +1,6 @@
 # nuubOS website
 
-The website and the user guide of [nuubOS](https://github.com/baf93/nuubOS):
+The website and the user guide of [nuubOS](https://github.com/nuubos/nuubOS):
 https://nuubos.github.io
 
 - The guide is in `docs/`, its menu in `sidebars.json`. Corrections are welcome: use

@@ -164,7 +164,7 @@ The first nightly of nuubOS 1.1 "Beacon".
 few demanding games. The next nightly brings it back to full speed.
 
 What comes next: the
-[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md).
+[Roadmap](https://github.com/nuubos/nuubOS/blob/main/ROADMAP.md).
 
 ## 1.0 "Atlas"
 

@@ -1,5 +1,5 @@
 // @ts-check
-const github = 'https://github.com/baf93/nuubOS';
+const github = 'https://github.com/nuubos/nuubOS';
 const downloads = 'https://sourceforge.net/projects/nuubos/files/';
 const discord = 'https://discord.gg/VHfUANfVvX';
 

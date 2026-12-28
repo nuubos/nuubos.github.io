@@ -51,5 +51,5 @@ text=#f5f6f8
 
 Colours are `#RRGGBB`. Tokens you leave out keep the default value. The full list of
 tokens is in the
-[theme format reference](https://github.com/baf93/nuubOS/blob/main/docs/themes.md).
+[theme format reference](https://github.com/nuubos/nuubOS/blob/main/docs/themes.md).
 Keep good contrast: the focus must stay visible on the handheld screen and on a TV.

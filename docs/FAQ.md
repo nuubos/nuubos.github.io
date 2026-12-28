@@ -136,4 +136,4 @@ same Wi-Fi): add games, change settings, see what is playing.
 
 On the [nuubOS Discord](https://discord.gg/VHfUANfVvX): `#general` for help and chat,
 `#bug-reports` for problems and `#feature-requests` for ideas. Bugs are tracked on
-[GitHub](https://github.com/baf93/nuubOS/issues).
+[GitHub](https://github.com/nuubos/nuubOS/issues).

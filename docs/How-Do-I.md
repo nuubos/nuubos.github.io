@@ -225,7 +225,7 @@ Back Up Now.** See [Storage, SD2 and Backup](Storage-SD2-and-Backup.md).
 ### Report a bug
 
 **Settings → System → Diagnostics** makes a support file. Open an issue on
-[GitHub](https://github.com/baf93/nuubOS/issues), attach it and write your version
+[GitHub](https://github.com/nuubos/nuubOS/issues), attach it and write your version
 (**Settings → System → System Information**).
 
 Not here? See the [FAQ](FAQ.md) and [Troubleshooting](Troubleshooting.md).

@@ -6,15 +6,15 @@ versions: '1.0+1.1'
 
 What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
 [nightlies](Nightly-Builds.md), then in the next stable release, 1.1.0. The
-[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md) shows their status. Please report anything else in the
-[issue tracker](https://github.com/baf93/nuubOS/issues) or on
+[Roadmap](https://github.com/nuubos/nuubOS/blob/main/ROADMAP.md) shows their status. Please report anything else in the
+[issue tracker](https://github.com/nuubos/nuubOS/issues) or on
 [Discord](https://discord.gg/VHfUANfVvX), with a diagnostic report (**Settings → System
 → Troubleshooting → Diagnostics**).
 
 ## Devices
 
 - RG28XX: some units show no picture
-  ([#50](https://github.com/baf93/nuubOS/issues/50)).
+  ([#50](https://github.com/nuubos/nuubOS/issues/50)).
 - RG34XX SP: on some units Wi-Fi does not connect.
 - RG35XX SP: once, after a whole night of sleep, the console woke with no sound and a
   frozen game. If it happens to you, create a diagnostic report before restarting.
@@ -36,7 +36,7 @@ What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
   the game run too fast. If a PSP game runs fast, set **Frameskip** to Off in its
   Game Settings.
 - Nintendo DS: graphics glitches in some games
-  ([#34](https://github.com/baf93/nuubOS/issues/34)).
+  ([#34](https://github.com/nuubos/nuubOS/issues/34)).
 - Covers and game info: some PlayStation games are not found.
 - PSP: heavy 3D games draw fewer frames (they keep full game speed); right after
   loading, a heavy scene can take a few seconds to settle.
@@ -54,7 +54,7 @@ What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
   8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
 - The PortMaster file patcher's animated background shakes
-  ([#40](https://github.com/baf93/nuubOS/issues/40)).
+  ([#40](https://github.com/nuubos/nuubOS/issues/40)).
 - With an Xbox-style controller, A and B are swapped in ports (they follow the
   console's labels).
   See [Ports and PortMaster](Ports-and-PortMaster.md).
@@ -76,7 +76,7 @@ These happen in 1.0 only. They are fixed in the 1.1 nightlies and will be in 1.1
 
 - 32-bit ports (many PortMaster ports) and ports made for X11 do not run.
 - Some 3D scenes of ports stop with GPU errors
-  ([#44](https://github.com/baf93/nuubOS/issues/44)).
+  ([#44](https://github.com/nuubos/nuubOS/issues/44)).
 - Some CPS arcade games show a wrong name in the library.
 - The charge limit is not always respected.
 - After sleep, Wi-Fi reconnects to a network you disconnected from.

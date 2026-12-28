@@ -34,7 +34,7 @@ newer than your nightly is out (1.1.0 for the Beacon nightlies). To go back to
 ## Found a bug?
 
 Tell me on the [Discord community](https://discord.gg/VHfUANfVvX) (#bug-reports) or
-in [GitHub Issues](https://github.com/baf93/nuubOS/issues). Write the version from
+in [GitHub Issues](https://github.com/nuubos/nuubOS/issues). Write the version from
 **Settings → System → Software Update** (for example `1.1.0-nightly.20261213`), your
 device, and what you did. Every report helps.
 

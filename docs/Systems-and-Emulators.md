@@ -42,4 +42,4 @@ If a game is slow: try the other emulator in Game Settings, turn off Bezels and 
 
 ## Licenses
 
-Some emulators (FinalBurn Neo, Genesis Plus GX, MAME 2003-Plus, PicoDrive, Snes9x, Mu) are licensed for noncommercial use only. The full list with licenses is in [package/libretro/README.md](https://github.com/baf93/nuubOS/blob/main/package/libretro/README.md).
+Some emulators (FinalBurn Neo, Genesis Plus GX, MAME 2003-Plus, PicoDrive, Snes9x, Mu) are licensed for noncommercial use only. The full list with licenses is in [package/libretro/README.md](https://github.com/nuubos/nuubOS/blob/main/package/libretro/README.md).

@@ -29,4 +29,4 @@ kept in a protected area of the system, never in the console backup or in diagno
 reports.
 
 The complete table, with every detail:
-[docs/privacy.md](https://github.com/baf93/nuubOS/blob/main/docs/privacy.md).
+[docs/privacy.md](https://github.com/nuubos/nuubOS/blob/main/docs/privacy.md).

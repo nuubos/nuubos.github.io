@@ -6,7 +6,7 @@ versions: '1.1'
 
 > **First beta.** Some things will be rough: tell me on the
 > [Discord community](https://discord.gg/VHfUANfVvX) or in
-> [GitHub Issues](https://github.com/baf93/nuubOS/issues).
+> [GitHub Issues](https://github.com/nuubos/nuubOS/issues).
 
 The Theme Studio is a visual theme editor in the
 [Web Control Panel](Web-Control-Panel.md). You build the theme on your computer, tablet

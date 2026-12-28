@@ -134,6 +134,6 @@ same Wi-Fi): add games, change settings, see what is playing.
 
 ### Where can I ask for help or talk with other users?
 
-On the [nuubOS Discord](https://discord.gg/VHfUANfVvX): `#help` for problems, `#showcase` for your setups, and
-the testing channels if you want to try new builds first. Bugs are tracked on
+On the [nuubOS Discord](https://discord.gg/VHfUANfVvX): `#general` for help and chat,
+`#bug-reports` for problems and `#feature-requests` for ideas. Bugs are tracked on
 [GitHub](https://github.com/baf93/nuubOS/issues).

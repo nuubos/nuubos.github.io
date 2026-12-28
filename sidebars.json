@@ -1,0 +1,361 @@
+{
+  "guide": [
+    {
+      "type": "doc",
+      "id": "How-Do-I",
+      "label": "How do I...?"
+    },
+    {
+      "type": "category",
+      "label": "Get nuubOS",
+      "collapsed": false,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Supported-Devices",
+          "label": "Supported Devices"
+        },
+        {
+          "type": "doc",
+          "id": "Releases",
+          "label": "Releases"
+        },
+        {
+          "type": "doc",
+          "id": "Nightly-Builds",
+          "label": "Nightly Builds"
+        },
+        {
+          "type": "doc",
+          "id": "Installation",
+          "label": "Installation"
+        },
+        {
+          "type": "doc",
+          "id": "First-Boot-and-Setup",
+          "label": "First Boot and Setup"
+        },
+        {
+          "type": "doc",
+          "id": "Updates",
+          "label": "Updates"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Grand Tour",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Grand-Tour",
+          "label": "Start the tour"
+        },
+        {
+          "type": "doc",
+          "id": "Home-and-Game-Library",
+          "label": "Home and Game Library"
+        },
+        {
+          "type": "doc",
+          "id": "Quick-Menu",
+          "label": "Quick Menu"
+        },
+        {
+          "type": "doc",
+          "id": "Users-and-Profiles",
+          "label": "Users and Profiles"
+        },
+        {
+          "type": "category",
+          "label": "Themes",
+          "collapsed": true,
+          "link": {
+            "type": "doc",
+            "id": "Themes"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "Theme-Studio",
+              "label": "Theme Studio"
+            },
+            {
+              "type": "doc",
+              "id": "Themes-in-Code",
+              "label": "Themes in Code"
+            },
+            {
+              "type": "doc",
+              "id": "Moods",
+              "label": "Moods (1.0)"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "Settings",
+          "collapsed": true,
+          "link": {
+            "type": "doc",
+            "id": "Settings"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "Settings-General",
+              "label": "General"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Connectivity",
+              "label": "Connectivity"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Controllers-and-Input",
+              "label": "Controllers & Input"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Gaming",
+              "label": "Gaming"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Library",
+              "label": "Library"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Display-and-Audio",
+              "label": "Display & Audio"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-Power",
+              "label": "Power"
+            },
+            {
+              "type": "doc",
+              "id": "Settings-System",
+              "label": "System"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Games",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Adding-Games",
+          "label": "Adding Games"
+        },
+        {
+          "type": "doc",
+          "id": "Controls",
+          "label": "Controls"
+        },
+        {
+          "type": "doc",
+          "id": "Playing-Games",
+          "label": "Playing Games"
+        },
+        {
+          "type": "doc",
+          "id": "Ports-and-PortMaster",
+          "label": "Ports and PortMaster"
+        },
+        {
+          "type": "doc",
+          "id": "BIOS-Files",
+          "label": "BIOS Files"
+        },
+        {
+          "type": "doc",
+          "id": "Game-Metadata",
+          "label": "Game Metadata"
+        },
+        {
+          "type": "category",
+          "label": "Systems",
+          "collapsed": true,
+          "link": {
+            "type": "doc",
+            "id": "Systems-and-Emulators"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "Systems-Home-Consoles",
+              "label": "Home Consoles"
+            },
+            {
+              "type": "doc",
+              "id": "Systems-Handhelds",
+              "label": "Handhelds"
+            },
+            {
+              "type": "doc",
+              "id": "Systems-Arcade",
+              "label": "Arcade"
+            },
+            {
+              "type": "doc",
+              "id": "Systems-Computers",
+              "label": "Computers"
+            },
+            {
+              "type": "doc",
+              "id": "Systems-Fantasy-Consoles-and-Engines",
+              "label": "Fantasy Consoles and Engines"
+            }
+          ]
+        },
+        {
+          "type": "doc",
+          "id": "Standalone-Emulators",
+          "label": "Standalone Emulators"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Apps",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Files",
+          "label": "Files"
+        },
+        {
+          "type": "doc",
+          "id": "Media-Player",
+          "label": "Media Player"
+        },
+        {
+          "type": "doc",
+          "id": "PC-Streaming",
+          "label": "PC Streaming"
+        },
+        {
+          "type": "doc",
+          "id": "Screen-Casting",
+          "label": "Screen Casting"
+        },
+        {
+          "type": "doc",
+          "id": "External-Applications",
+          "label": "External Applications"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Connect",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Wi-Fi-and-Bluetooth",
+          "label": "Wi-Fi and Bluetooth"
+        },
+        {
+          "type": "doc",
+          "id": "TV-and-HDMI",
+          "label": "TV and HDMI"
+        },
+        {
+          "type": "doc",
+          "id": "Web-Control-Panel",
+          "label": "Web Control Panel"
+        },
+        {
+          "type": "doc",
+          "id": "Remote-Access",
+          "label": "Remote Access"
+        },
+        {
+          "type": "doc",
+          "id": "Syncthing",
+          "label": "Syncthing"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Help",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Troubleshooting",
+          "label": "Troubleshooting"
+        },
+        {
+          "type": "doc",
+          "id": "Known-Issues",
+          "label": "Known Issues"
+        },
+        {
+          "type": "doc",
+          "id": "Storage-SD2-and-Backup",
+          "label": "Storage, SD2 and Backup"
+        },
+        {
+          "type": "doc",
+          "id": "FAQ",
+          "label": "FAQ"
+        },
+        {
+          "type": "link",
+          "label": "Discord community",
+          "href": "https://discord.gg/VHfUANfVvX"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "About",
+      "collapsed": true,
+      "items": [
+        {
+          "type": "doc",
+          "id": "Release-Notes",
+          "label": "Release Notes"
+        },
+        {
+          "type": "doc",
+          "id": "Nightly-and-RC-Notes",
+          "label": "Nightly and RC Notes"
+        },
+        {
+          "type": "link",
+          "label": "Roadmap",
+          "href": "https://github.com/baf93/nuubOS/blob/main/ROADMAP.md"
+        },
+        {
+          "type": "doc",
+          "id": "Privacy",
+          "label": "Privacy"
+        },
+        {
+          "type": "doc",
+          "id": "License",
+          "label": "License"
+        },
+        {
+          "type": "link",
+          "label": "Technical docs",
+          "href": "https://github.com/baf93/nuubOS/blob/main/docs/technical/README.md"
+        }
+      ]
+    }
+  ]
+}

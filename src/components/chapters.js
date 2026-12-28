@@ -18,7 +18,7 @@ export default [
     items: [
       ['Moonlight and Steam Link', 'Your PC games, streamed over Wi-Fi.', 'PC-Streaming'],
       ['PortMaster', 'Browse, install, play. 32\u2011bit ports too.', 'Ports-and-PortMaster'],
-      ['PICO-8', 'Your own copy, with Splore.', 'Systems-Fantasy-Consoles-and-Engines'],
+      ['Native PICO-8', 'Your own copy, with Splore.', 'Systems-Fantasy-Consoles-and-Engines'],
       ['Other apps', 'Your own Linux programs, on Home.', 'External-Applications'],
     ],
   },

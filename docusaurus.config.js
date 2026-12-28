@@ -54,6 +54,7 @@ export default {
           {label: 'Report a bug', href: `${github}/issues`},
           {label: 'Roadmap', href: `${github}/blob/main/ROADMAP.md`}]},
         {title: 'Project', items: [
+          {label: 'Philosophy', to: '/#philosophy'},
           {label: 'Source code', href: github},
           {label: 'Privacy', to: '/docs/Privacy'},
           {label: 'License', to: '/docs/License'}]},

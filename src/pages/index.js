@@ -2,6 +2,7 @@ import {useState} from 'react';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Logo from '../components/Logo';
 import Console from '../components/Console';
@@ -25,10 +26,20 @@ const figures = [
   ['0', 'ads and telemetry'],
 ];
 
+const philosophy = [
+  ['Play comes first', 'Switch on, pick a game, play. The rest waits in the menus until you need it.'],
+  ['Ready from the start', 'It works well before you touch a setting. Change one and nuubOS keeps your choice.'],
+  ['Made for buttons', 'No mouse, no touch screen, no keyboard. The same controls in your hands and on the TV.'],
+  ['Small on purpose', 'What the system does not use is left for your games and your battery.'],
+  ['Yours', 'No account, no ads, no telemetry. Your games and saves stay on your card.'],
+  ['Free and open', 'Built on the mainline Linux kernel, with only open source drivers. Anyone can read the code and make it better.'],
+];
+
 const devices = ['RG28XX', 'RG34XX', 'RG34XX SP', 'RG35XX 2024', 'RG35XX H', 'RG35XX Plus', 'RG35XX Pro', 'RG35XX SP', 'RG40XX H', 'RG40XX-V', 'RG CubeXX', 'RG SP'];
 
 export default function Home() {
   const {github, discord} = useDocusaurusContext().siteConfig.customFields;
+  useBrokenLinks().collectAnchor('philosophy');
   const [t, setScreen] = useState(screens[0]);
   const [device, setDevice] = useState('');
   return (
@@ -69,6 +80,12 @@ export default function Home() {
             </ul>
           </section>
         ))}
+
+        <section id="philosophy" className="band philosophy">
+          <h2>The nuubOS philosophy</h2>
+          <p className="idea">You used to switch a console on and play. nuubOS is made to give you that again.</p>
+          <ul>{philosophy.map(([title, text]) => <li key={title}><h3>{title}</h3><p>{text}</p></li>)}</ul>
+        </section>
 
         <section className="band">
           <h2>Supported devices</h2>

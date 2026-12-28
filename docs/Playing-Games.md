@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Playing Games
 
 ## Save states
@@ -24,7 +28,7 @@ is replaced. The number of slots is set in **Settings → Gaming → Save State 
 When you quit a game, sleep, restart or switch off, nuubOS saves the state
 automatically. The next time you press confirm on the game, it continues from the
 newest state. To start fresh, hold confirm on the game → **Start from the
-Beginning**.
+Beginning**. <span class="v11">1.1</span> In Start Game, the top face button deletes a save.
 
 Saves and states belong to the user who plays: every user has their own.
 
@@ -40,11 +44,14 @@ Saves and states belong to the user who plays: every user has their own.
 
 Game Details → **Game Settings** changes one game only:
 
-- **Emulator**: another core for this system, or **Get More Emulators** to download
+- **Emulator**: another emulator for this system, or **Get More Emulators** to download
   one.
 - **Aspect Ratio**: as the game, 4:3, 16:9, full screen, or integer scaling.
-- **Video Filter**: sharp, smooth or pixel; CRT systems default to the CRT Effect
-  when it is on.
+- **Video Filter**: sharp, smooth or pixel; systems that were played on a TV use the
+  CRT Effect when it is on. <span class="v11">1.1</span> **LCD Grid** imitates a handheld's screen, and
+  [your own shaders](#your-own-shaders) are listed here too.
+- <span class="v11">1.1</span> **Video Driver**: **Vulkan** (default) answers the buttons faster. Choose
+  **OpenGL** if a game looks wrong.
 - **Emulation Accuracy** (Nintendo DS, Dreamcast): Fast, the default, or Accurate /
   Precise if a game misbehaves. On Dreamcast, Fast can draw smoke and glass wrong.
 - **Resolution** (PS1, PSP, Dreamcast, Saturn, N64): **Auto**, 1x or 2x. Auto is 1x
@@ -59,13 +66,13 @@ Game Details → **Game Settings** changes one game only:
   when a game expects another layout: on two-button Nintendo systems you can make X
   and Y work as A and B. **Reset Controls** puts them back. Game hotkeys keep their
   usual buttons.
-- **<System> Settings**: opens the settings shared by all the games of that system
+- **(System) Settings**, for example *PlayStation Settings*: opens the settings shared by all the games of that system
   (see below).
 - **Reset Game Settings**: back to the system's and your general settings.
 
 ### System settings
 
-**Settings → Gaming → System Settings**, or the **<System> Settings** row of any
+**Settings → Gaming → System Settings**, or the **(System) Settings** row of any
 game's Game Settings, holds the same rows for **every game of a system**: emulator,
 aspect ratio, video filter, accuracy, accessory, resolution, frameskip and controls.
 A game uses them unless it has its own setting; the list shows how many games of the
@@ -82,15 +89,26 @@ General options, for each user, in **Settings → Gaming**:
 | Performance Overlay | Show frame rate, CPU, RAM, temperature, battery, clock on top of games; choose the items |
 | Picture Position | Where the game sits when it does not fill the screen: top, center (default) or bottom |
 | Bezels | Fill the black borders around the picture with a frame in the colour of the console. The picture size never changes |
-| CRT Effect | A soft TV-screen look for consoles that were played on a TV |
+| CRT Effect | A soft TV-screen look for consoles that were played on a TV. On by default in 1.0, off in 1.1 |
 
 ## Picture
 
-By default the game fills as much of the screen height as possible with whole
-pixel steps, centred on the screen (**Settings → Gaming → Picture Position** puts it
-at the top or bottom instead). Small pictures (Game Boy Advance, PSP, DS) are scaled
+The game is centred on the screen (**Settings → Gaming → Picture Position** puts it at
+the top or bottom instead).
+
+- In 1.0 it fills as much of the screen height as possible with whole pixel steps.
+- <span class="v11">1.1</span> It fills the screen and keeps its shape, with a sharp filter that avoids
+  shimmering.
+
+Small pictures (Game Boy Advance, PSP, DS) are scaled
 to fit. On square screens (RG CubeXX), 4:3 TV games fill the height and lose a
 few columns on each side.
+
+### Your own shaders
+
+<span class="v11">1.1</span> Copy RetroArch shader presets into the `shaders` folder of the internal storage:
+`.slangp` files for Vulkan, `.glslp` files for OpenGL. They appear in **Video Filter**,
+after the ones of nuubOS. Heavy shaders can slow a game down.
 
 ## Nintendo DS
 
@@ -100,6 +118,9 @@ screen fills the picture, the bottom one sits see-through in a corner) and a
 **single screen**. Change it with **Menu + Select** or from the Quick Menu
 (**Screen Layout**); R2 in the game swaps the two screens. In picture in picture,
 Quick Menu → **Small Screen Position** moves the small screen to another corner.
+
+<span class="v11">1.1</span> Quick Menu → **Auto Swap Screens**: the two screens swap by themselves when the game
+needs it.
 
 The touch screen works with the **stylus**: turn it on with **Menu + R2** or the
 Quick Menu (**Stylus**). It moves with the right stick, or the left stick or D-pad on
@@ -176,10 +197,11 @@ latency...). Changes are kept for your user.
   **RetroArch** row to the Quick Menu during a game.
 - **Home → Applications → RetroArch** opens its menu without a game.
 - If something stops working after a change there, **Settings → System → Recovery →
-  Reset RetroArch Settings** puts your RetroArch options, core options and remaps back
+  Reset RetroArch Settings** (**Reset Emulator Settings** in 1.1) puts your RetroArch options, core options and remaps back
   to the defaults. Games, saves and states are kept.
 
 ## Screenshots
 
-Menu + L2, or Quick Menu → Screenshot. They are saved in your user's `screenshots`
+Menu + L2, or Quick Menu → Screenshot. <span class="v11">1.1</span> Menu + L2 also works in menus and in
+ports. They are saved in your user's `screenshots`
 folder.

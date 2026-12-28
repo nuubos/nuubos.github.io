@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Files
 
 **Files** is the console's file manager. Use it to copy games from a USB drive or

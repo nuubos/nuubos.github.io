@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Syncthing
 
 [Syncthing](https://syncthing.net) keeps your saves in sync between your consoles, a
@@ -31,6 +35,8 @@ opens:
    - **Games** and **Games on SD2** (off by default): the ROM folder of this
      console's card and of the SD2 card, shared by every profile. Games on SD2 waits
      while the card is out.
+   - <span class="v11">1.1</span> **Add a Folder**: a folder of your choice, such as the saves of one system, a
+     port's folder or your music.
 3. **Prepare the other device**: the guide tells you what to do there.
    - Another nuubOS console: open the same page on it.
    - A computer or NAS: install Syncthing from syncthing.net (or the NAS app).
@@ -58,3 +64,5 @@ opens:
 - **Sync Away from Home** (off by default) lets devices find each other over the
   Internet. **Allow Relays** (off by default) also lets the encrypted data pass
   through public relays when a direct connection is impossible.
+- <span class="v11">1.1</span> **Wait for Sync After Sleep** (off by default): after waking up, a game starts once
+  your saves are in sync. It waits 10 seconds at most, and you can choose **Play Now**.

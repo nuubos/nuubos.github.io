@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Home Consoles
 
 <sub>[Systems](Systems-and-Emulators.md) › Home Consoles</sub>
@@ -8,7 +12,7 @@ The consoles that plugged into a TV, from the Atari 2600 to the Dreamcast.
 
 | System | Folder | Emulators | File types | BIOS |
 |---|---|---|---|---|
-| Nintendo Entertainment System | `nes`<br><sub>also famicom, fc, nintendo</sub> | **FCEUmm** | nes, fds, unf, unif, zip | — |
+| Nintendo Entertainment System | `nes`<br><sub>also famicom, fc, nintendo</sub> | **FCEUmm** · arqNES (1.1) | nes, fds, unf, unif, zip | — |
 | Famicom Disk System | `fds`<br><sub>also famicomdisksystem, disksystem</sub> | **FCEUmm** | fds, zip | [Required](BIOS-Files.md#required) |
 | Super Nintendo | `snes`<br><sub>also superfamicom, sfc, supernes</sub> | **Snes9x** | sfc, smc, swc, fig, bs, zip | — |
 | Satellaview | `satellaview`<br><sub>also bsx, bsxsatellaview</sub> | **Snes9x** | bs, sfc, smc, zip | [Required](BIOS-Files.md#required) |
@@ -20,7 +24,7 @@ The consoles that plugged into a TV, from the Atari 2600 to the Dreamcast.
 | Mega-CD / Sega CD | `segacd`<br><sub>also megacd, segamegacd</sub> | **Genesis Plus GX** · PicoDrive | chd, cue, m3u | [Required](BIOS-Files.md#required) |
 | Sega 32X | `sega32x`<br><sub>also 32x</sub> | **PicoDrive** | 32x, zip | — |
 | Sega Saturn | `saturn`<br><sub>also segasaturn</sub> | **YabaSanshiro** | chd, cue, m3u | [Required](BIOS-Files.md#required) |
-| Dreamcast | `dreamcast`<br><sub>also dc, segadreamcast</sub> | **Flycast** | chd, cdi, gdi, m3u | [Optional](BIOS-Files.md#optional) |
+| Dreamcast | `dreamcast`<br><sub>also dc, segadreamcast</sub> | **Flycast** (1.1: standalone) | chd, cdi, gdi, m3u | [Optional](BIOS-Files.md#optional) |
 | PlayStation | `psx`<br><sub>also ps1, ps, psone</sub> | **PCSX ReARMed** | chd, cue, m3u, pbp | [Optional](BIOS-Files.md#optional) |
 | PC Engine / TurboGrafx-16 | `pcengine`<br><sub>also pce, turbografx, turbografx16</sub> | **Beetle PCE Fast** | pce, chd, cue, m3u, zip | — |
 | PC Engine CD | `pcecd`<br><sub>also pcenginecd, turbografxcd, tgcd</sub> | **Beetle PCE Fast** | cue, chd, ccd, m3u | [Required](BIOS-Files.md#required) |
@@ -39,7 +43,7 @@ The consoles that plugged into a TV, from the Atari 2600 to the Dreamcast.
 
 ## Good to know
 
-- Everything up to the 16-bit consoles runs at full speed. PlayStation runs at twice its resolution with the CRT look.
+- Everything up to the 16-bit consoles runs at full speed. PlayStation runs at twice its resolution.
 - Nintendo 64, Saturn and Dreamcast: most games run well, some are slow. If one is, try the other emulator in **Game Settings → Emulator**, or turn off Bezels and the CRT Effect for that game.
 - Disc games: `.chd` is the smallest; `.cue` + `.bin` work too. Several discs: an `.m3u` list, one disc per line (see [Adding Games](Adding-Games.md)).
 

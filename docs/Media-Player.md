@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Media Player
 
 Home → Applications → **Media** plays music and video from:
@@ -39,6 +43,8 @@ Now Playing → left face button → **Screen Off** turns the screen off while t
 plays, to save battery. Press **Start** or **Power** to turn it back on; every other
 button is ignored, so the console can sit in a pocket.
 
+<span class="v11">1.1</span> On consoles with a lid you can also just close it: the music keeps playing.
+
 ## Video
 
 | | |
@@ -65,6 +71,11 @@ button is ignored, so the console can sit in a pocket.
 | Back | Stop |
 
 Videos remember where you stopped.
+
+### TV channels
+
+<span class="v11">1.1</span> Copy a channel list (`.m3u` or `.m3u8`, with `http` addresses) into a `Videos` folder.
+It appears under **TV Channels**. nuubOS does not include any channel.
 
 ## Jellyfin
 

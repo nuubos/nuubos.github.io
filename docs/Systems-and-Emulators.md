@@ -1,6 +1,10 @@
+---
+versions: '1.0+1.1'
+---
+
 # Systems and Emulators
 
-nuubOS plays games through [RetroArch](https://www.retroarch.com/) and libretro emulators ("cores") chosen and tuned for the H700: **84 systems**. Each system has a default emulator; where there are more, pick one per game in **Game Details → Game Settings → Emulator**. **Get More Emulators** in the same place downloads other cores from the libretro servers. Since 1.1 Beacon nightly 4 some systems also have a [standalone emulator](Standalone-Emulators.md), and you can add your own.
+nuubOS plays games through [RetroArch](https://www.retroarch.com/) and libretro emulators ("cores") chosen and tuned for the H700: **84 systems**. Each system has a default emulator; where there are more, pick one per game in **Game Details → Game Settings → Emulator**. **Get More Emulators** in the same place downloads other cores from the libretro servers. <span class="v11">1.1</span> Some systems use a [standalone emulator](Standalone-Emulators.md), and you can add your own.
 
 ## Browse by kind
 
@@ -10,7 +14,7 @@ nuubOS plays games through [RetroArch](https://www.retroarch.com/) and libretro 
 | **[Handhelds](Systems-Handhelds.md)** | Game Boy family, DS, PSP, Game Gear, Neo Geo Pocket, WonderSwan, Lynx... |
 | **[Arcade](Systems-Arcade.md)** | FinalBurn Neo, MAME 2003-Plus, CPS 1-3, Neo Geo, NAOMI, Atomiswave |
 | **[Computers](Systems-Computers.md)** | Commodore, Amiga, MS-DOS, Atari ST, MSX, ZX Spectrum, PC-98, X68000... |
-| **[Fantasy Consoles and Engines](Systems-Fantasy-Consoles-and-Engines.md)** | PICO-8, TIC-80, Lutro, ScummVM |
+| **[Fantasy Consoles and Engines](Systems-Fantasy-Consoles-and-Engines.md)** | PICO-8, TIC-80, Lutro, ScummVM, Java phone games (1.1) |
 
 ## Folders
 

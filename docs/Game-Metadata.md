@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Game Metadata
 
 nuubOS can fill your library with **cover art and game information**: description,

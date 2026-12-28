@@ -1,3 +1,8 @@
+---
+versions: '1.0+1.1'
+toc_max_heading_level: 2
+---
+
 # How do I...?
 
 Quick answers to everyday questions, each with the exact steps. "Bottom button" is the
@@ -11,165 +16,216 @@ face button nearest to you; see [Controls](Controls.md).
 
 ## Games
 
-**...add games from my computer?**
+### Add games from my computer
+
 Turn on **Settings → Connectivity → Web Administration**, open the address it shows
 in your computer's browser, sign in, go to **Library** and drop the files on **Add
 Games**. More ways: [Adding Games](Adding-Games.md).
 
-**...add games from a USB stick?**
+### Add games from a USB stick
+
 Plug it in, open **Applications → Files**, open the stick, mark the games with the
 **top button**, press the **left button** → **Add to Library**. See [Files](Files.md).
 
-**...find a game quickly?**
+### Find a game quickly
+
 Press **Select** on Home and type part of the name, or filter by system, decade,
 genre, players. See [Find a Game](Home-and-Game-Library.md#find-a-game).
 
-**...get covers and descriptions?**
-**Settings → Library → Get Metadata for All Games** (Wi-Fi needed). For one game:
-**top button** on it → **Get Metadata**. See [Game Metadata](Game-Metadata.md).
+### Get covers and descriptions
 
-**...fix a wrong cover or a game that is not found?**
+**Settings → Library → Get Metadata for All Games** (Wi-Fi needed). For one game:
+**top button** on it → **Update**. See [Game Metadata](Game-Metadata.md).
+
+### Fix a wrong cover or a game that is not found
+
 Game Details → **Advanced Search** → **Search Name**: type the real title (or change
 **Search System** for a port of a game from another system), then **Update**.
 
-**...make a list of favourite games?**
+### Make a list of favourite games
+
 Game Details → **Collections** → **New Collection**. Collections appear on Home.
 
-**...mark a game as completed?**
-Game Details → **Tags** → **Completed** (or Playing, Backlog, Mastered, Dropped,
+### Mark a game as completed
+
+Game Details → **Tags** → **Completed** (or Playing, Backlog, 100%, Dropped,
 Broken).
 
-**...delete a game?**
+### Delete a game
+
 Game Details → **Delete Game**, press twice. Your saves are kept.
 
-**...play a game with another emulator?**
+### Play a game with another emulator
+
 Game Details → **Game Settings** → **Emulator**. **Get More Emulators** downloads
 others.
 
-**...play together with a friend on another console?**
+### Play together with a friend on another console
+
 Both on the same Wi-Fi: in the game, Quick Menu → **Netplay** → **Host Game**; your
 friend opens **Applications → Netplay** and joins. See
 [Netplay](Playing-Games.md#netplay-local-network).
 
 ## Saving
 
-**...save my game?**
+### Save my game
+
 In the game, **Menu + R1** (or Quick Menu → **Save State**). Sleeping, switching off
 or quitting also saves by itself.
 
-**...go back to an older save?**
+### Go back to an older save
+
 On Home, **hold the bottom button** on the game: **Start Game** lists every save
 with its picture and time. In a game: Quick Menu → **State Slot**, then **Load
 State**.
 
-**...quit a game?**
+### Quit a game
+
 **Menu + Start**, or Quick Menu → **Quit Game**. It saves first.
 
-**...use cheats?**
-Quick Menu → **Cheats** (the cheat collection is downloaded once from Settings →
-Gaming). See [Cheats](Playing-Games.md#cheats).
+### Use cheats
+
+Quick Menu → **Cheats** (the cheat collection is downloaded once from **Settings →
+Library → Cheat Collection**). See [Cheats](Playing-Games.md#cheats).
 
 ## Look and sound
 
-**...change the language?**
+### Change the language
+
 **Settings → General → Language.** Each user has their own.
 
-**...change the colours?**
-**Settings → General → Mood.** See [Moods](Moods.md). From 1.1 nightly 4: **Settings → General → Theme**, see [Themes](Themes.md).
+### Change the colours
 
-**...make my own theme?**
-In the web panel: **Theme Editor**, see [Theme Studio](Theme-Studio.md). Or write it by hand: [Themes in Code](Themes-in-Code.md).
+1.0: **Settings → General → Mood**, see [Moods](Moods.md).
 
-**...turn off the music on Home?**
-**Settings → Display & Audio → Home Music**: set it to the lowest level.
+<span class="v11">1.1</span> **Settings → General → Theme**, see [Themes](Themes.md).
 
-**...turn off the menu sounds?**
+### Make my own theme
+
+<span class="v11">1.1</span> In the web panel: **Theme Editor**, see [Theme Studio](Theme-Studio.md). Or write it by hand: [Themes in Code](Themes-in-Code.md).
+
+### Turn off the music on Home
+
+**Settings → Display & Audio → Home Music**: off.
+
+### Turn off the menu sounds
+
 **Settings → Display & Audio → Navigation Sounds**: off.
 
-**...use headphones?**
+### Use headphones
+
 Plug them in, or pair Bluetooth headphones in **Settings → Connectivity → Bluetooth
 → Connect New Device**. The sound moves to them by itself.
 
-**...take a screenshot?**
-In a game, **Menu + L2**. Screenshots are in your user's `screenshots` folder.
+### Take a screenshot
 
-**...see the frame rate?**
+In a game, **Menu + L2**. <span class="v11">1.1</span> It also works in menus and in ports. Screenshots are in your user's `screenshots` folder.
+
+### Make the text bigger
+
+<span class="v11">1.1</span> **Settings → Display & Audio → Text Size.**
+
+### Read books and comics
+
+<span class="v11">1.1</span> **Applications → KOReader.** See [KOReader](KOReader.md).
+
+### See the frame rate
+
 Quick Menu → **Performance Overlay**.
 
 ## Controllers
 
-**...connect a Bluetooth controller?**
+### Connect a Bluetooth controller
+
 **Settings → Connectivity → Bluetooth → Connect New Device**, put the controller in
 pairing mode, choose it.
 
-**...change which controller is player 1?**
+### Change which controller is player 1
+
 **Settings → Controllers & Input → Player Assignment**, or Quick Menu → **Player
 Assignment** during a game.
 
-**...change what a button does?**
+### Change what a button does
+
 **Settings → Controllers & Input → Controllers** → your controller → remap.
 
-**...change the game hotkeys?**
+### Change the game hotkeys
+
 **Settings → Controllers & Input → Game Hotkeys.**
 
 ## Users
 
-**...add a user?**
+### Add a user
+
 **Settings → General → Manage Users** → add, type a name, pick a picture.
 
-**...switch user?**
+### Switch user
+
 Quick Menu → **Switch User** (not during a game).
 
-**...start straight into my profile?**
+### Start straight into my profile
+
 **Settings → General → Startup** → **Direct Login**, then **Boot User** → you.
 
 ## TV and network
 
-**...play on the TV?**
+### Play on the TV
+
 Connect an HDMI cable: picture and sound move to the TV. Use a USB or Bluetooth
 controller. See [TV and HDMI](TV-and-HDMI.md).
 
-**...show the screen on a Chromecast or a Windows PC?**
+### Show the screen on a Chromecast or a Windows PC
+
 Quick Menu → **Cast Screen** → choose the receiver. See [Screen Casting](Screen-Casting.md).
 
-**...stream games from my PC?**
+### Stream games from my PC
+
 **Applications → Moonlight** or **Steam Link**. See [PC Streaming](PC-Streaming.md).
 
-**...connect to Wi-Fi?**
+### Connect to Wi-Fi
+
 **Settings → Connectivity → Wi-Fi** → your network → password. See
 [Wi-Fi and Bluetooth](Wi-Fi-and-Bluetooth.md).
 
-**...open the console's files from my PC?**
-Turn on **Settings → Connectivity → File Sharing (SMB)** and open the address it
-shows in File Explorer or Finder. See [Remote Access](Remote-Access.md).
+### Open the console's files from my PC
 
-**...keep my saves the same on two consoles?**
+Turn on **Settings → Connectivity → File Sharing (SMB)** and open the address it
+shows in File Explorer or Finder. <span class="v11">1.1</span> Or use a USB cable. See [Remote Access](Remote-Access.md).
+
+### Keep my saves the same on two consoles
+
 **Settings → Gaming → Syncthing.** See [Syncthing](Syncthing.md).
 
 ## Battery
 
-**...make the battery last longer?**
+### Make the battery last longer
+
 Quick Menu → **Battery Saver** on, lower the brightness, set the RGB lights to a calm
 effect. See [Settings → Power](Settings-Power.md).
 
-**...stop the battery from always charging to 100 %?**
+### Stop the battery from always charging to 100 %
+
 **Settings → Power → Charge Limit** → 80 %.
 
-**...stop the console from going to sleep?**
+### Stop the console from going to sleep
+
 **Settings → Power → Sleep After** → Off.
 
 ## Keeping things safe
 
-**...back up everything?**
+### Back up everything
+
 Put a second card in SD2 (or plug in a USB drive) → **Settings → System → Backup →
 Back Up Now.** See [Storage, SD2 and Backup](Storage-SD2-and-Backup.md).
 
-**...update nuubOS?**
+### Update nuubOS
+
 **Settings → System → Software Update → Check.** See [Updates](Updates.md).
 
-**...report a bug?**
+### Report a bug
+
 **Settings → System → Diagnostics** makes a support file. Open an issue on
 [GitHub](https://github.com/baf93/nuubOS/issues), attach it and write your version
-(**System Information**).
+(**Settings → System → System Information**).
 
 Not here? See the [FAQ](FAQ.md) and [Troubleshooting](Troubleshooting.md).

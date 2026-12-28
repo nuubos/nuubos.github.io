@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Storage, SD2 and Backup
 
 ## The two card slots

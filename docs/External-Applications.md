@@ -1,3 +1,7 @@
+---
+versions: '1.1'
+---
+
 # External Applications
 
 Besides the built-in apps, you can add your own programs to Home → **Applications**:

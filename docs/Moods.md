@@ -1,8 +1,12 @@
-# Moods (themes)
+---
+versions: '1.0'
+---
 
-> **From 1.1 nightly 4, Moods grew into [Themes](Themes.md)**: fonts, backgrounds,
+# Moods
+
+> **In 1.1, Moods grew into [Themes](Themes.md)**: fonts, backgrounds,
 > sounds, layouts and more, and a visual editor, the [Theme Studio](Theme-Studio.md).
-> Your Moods keep working there. This page describes nuubOS 1.0.
+> Your Moods keep working there.
 
 A Mood changes the colours of nuubOS: Home, Settings, the Quick Menu, the web control
 panel, the bezels around games and, with Aurora lighting, the RGB rings. Each user

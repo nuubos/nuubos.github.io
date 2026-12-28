@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Quick Menu
 
 Press the **Menu button** anywhere (Home, Settings, a game, a stream, a video) to
@@ -27,6 +31,10 @@ clock and the battery are at the top.
   **Settings → Gaming → RetroArch in the Quick Menu** on)
 - Screenshot
 - Performance Overlay: frame rate, CPU, temperature, battery on top of the game
+- <span class="v11">1.1</span> Auto Swap Screens (Nintendo DS): the two screens swap by themselves when the game
+  needs it
+- <span class="v11">1.1</span> Emulator Menu: the emulator's own menu, with a
+  [standalone emulator](Standalone-Emulators.md)
 - Quit Game
 
 Load State, Restart Game and Quit Game ask for a second press, so you do not lose
@@ -34,7 +42,9 @@ progress by mistake. The game is paused while the menu is open.
 
 **GAME / PORTMASTER / TERMINAL / RETROARCH** (during a port, over PortMaster's own
 screen, the Terminal or RetroArch's menu): Resume and Quit (Quit Game, Quit
-PortMaster, Quit Terminal, Quit RetroArch). The port pauses while the menu is open. See
+PortMaster, Quit Terminal, Quit RetroArch). The port pauses while the menu is open.
+<span class="v11">1.1</span> **Game Menu** opens the port's own menu, if it has one. With **Hold Menu for Quick Menu**
+on, a short press goes to the port and a long one opens the Quick Menu. See
 [Ports and PortMaster](Ports-and-PortMaster.md).
 
 **STREAM / STEAM LINK** (during a PC stream): Resume, PC Home Button, Steam Quick
@@ -60,6 +70,7 @@ progress and a Stop action.
 **SYSTEM**
 
 - Battery Saver: on or off (lower CPU speed and lights; also in Settings → Power)
+- <span class="v11">1.1</span> Wi-Fi and Bluetooth: on or off
 - Sleep, Reboot, Power Off (Reboot and Power Off ask for a second press)
 
 ## Notifications

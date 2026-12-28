@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Releases
 
 Every nuubOS image is on the
@@ -38,7 +42,6 @@ nuubOS versions are `MAJOR.MINOR.PATCH`, the way most software counts:
 | Example | What it means |
 |---|---|
 | `1.0.0` | A stable release; every `MAJOR.MINOR` also has a codename (1.0 "Atlas", 1.1 "Beacon") |
-| `1.0.1` | Bug fixes for 1.0.0 |
 | `1.1.0` | New features |
 | `2.0.0` | A big change, for example one that needs a fresh installation |
 | `1.0.0-rc.3` | Release candidate 3 of 1.0.0: what 1.0.0 will be, unless a bug turns up |

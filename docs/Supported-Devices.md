@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Supported Devices
 
 nuubOS runs on Anbernic handhelds with the Allwinner H700 chip. The same image works
@@ -30,8 +34,7 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 (for "panel revision 6").
 
 - Start with the plain name (for example `rg35xx-plus`).
-- If the screen stays black (even with the backlight on, the boot music playing and
-  the lights on) or shows garbled colours after the boot logo should appear,
+- If the screen stays black (even with the backlight and the lights on) or shows garbled colours after the boot logo should appear,
   switch the console off, change the name to the variant (`rg35xx-plus-v6`) and
   try again. Choosing the wrong variant does not harm the console.
 
@@ -42,7 +45,7 @@ Some models were sold with a newer screen. The variant names end in `-v2` or `-v
 | Screen | 640x480 on most models, 720x720 on the RG CubeXX, 720x480 on the RG34XX family, 480x640 turned sideways on the RG28XX |
 | Analog sticks | Two on RG35XX H, RG35XX Pro, RG34XX SP, RG40XX H and RG CubeXX; one on RG40XX-V; none on the others |
 | RGB lights | RG40XX H/V and RG CubeXX |
-| Lid (closing puts the console to sleep, opening wakes it: Settings → System → EXPERIMENTAL → Open Lid to Wake) | RG35XX SP, RG34XX SP, RG SP |
+| Lid | RG35XX SP, RG34XX SP, RG SP. Closing it puts the console to sleep; [Open Lid to Wake](Settings-System.md#open-lid-to-wake) is optional |
 | Second card slot (SD2) | All models |
 | HDMI output | All models with an HDMI port |
 | Wi-Fi and Bluetooth | Models with Wi-Fi (Realtek RTL8821CS). The original RG35XX 2024 has none |

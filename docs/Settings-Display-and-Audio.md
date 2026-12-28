@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Display & Audio
 
 <sub>[Settings](Settings.md) › Display & Audio</sub>
@@ -10,45 +14,67 @@ The screen, where the sound goes, and the console's own sounds.
 
 ## DISPLAY
 
-**Brightness**
-: Screen brightness (default 60 %). Also in the Quick Menu.
+### Brightness
 
-**Color Temperature** (on screens that support it)
-: Warmer or cooler colours.
+Screen brightness (default 60 %). Also in the Quick Menu.
+
+### Color Temperature
+
+Warmer or cooler colours. Shown only on screens that support it.
+
+### Night Light
+
+<span class="v11">1.1</span> Warmer colours for the evening: **Off**, **On**, or **Scheduled**. **Night Light Strength** sets how warm, **Night Light Starts** and **Night Light Ends** set the times for Scheduled. Shown only on screens that support it.
+
+### Text Size
+
+<span class="v11">1.1</span> **Default**, **Large** or **Extra Large** text in the whole interface.
 
 ## AUDIO
 
-**Audio Output**
-: **Automatic** (default) picks, in this order: Bluetooth headphones or speaker, wired headphones, the TV over HDMI, the speaker. Or choose one output yourself.
+### Audio Output
 
-**Volume**
-: The volume of the output in use. Every output remembers its own volume. Press the bottom button to mute.
+**Automatic** (default) picks, in this order: Bluetooth headphones or speaker, wired headphones, the TV over HDMI, the speaker. Or choose one output yourself.
 
-**Volume Button Step**
-: How much one press of the volume buttons changes the volume: 1, 2, 5 or 10 %.
+### Volume
 
-**Applications**
-: The volume of games and apps compared with the system sounds.
+The volume of the output in use. Every output remembers its own volume. Press the bottom button to mute.
 
-**Home Music**
-: Music on Home, on or off; the row below it sets its volume. nuubOS plays the MP3 files in your user's `music` folder, in random order; without any, a few built-in tracks.
+### Volume Button Step
 
-**Test Sound**
-: Plays a sound on the current output.
+How much one press of the volume buttons changes the volume: 1, 2, 5 or 10 %.
+
+### Applications
+
+The volume of games and apps compared with the system sounds.
+
+### Home Music
+
+Music on Home, on or off; the row below it sets its volume. nuubOS plays the MP3 files in your user's `music` folder, in random order; without any, a few built-in tracks.
+
+### Test Sound
+
+Plays a sound on the current output.
 
 ## SOUNDS
 
-**System Sounds**
-: The volume of the interface sounds.
+### System Sounds
 
-**Navigation Sounds**
-: The little sounds when you move and confirm.
+The volume of the interface sounds.
 
-**Notification Sounds**
-: The sound that comes with a notification.
+### Navigation Sounds
 
-**Power Sounds**
-: Sounds at start-up, sleep and power off.
+The little sounds when you move and confirm.
+
+### Notification Sounds
+
+The sound that comes with a notification.
+
+### Power Sounds
+
+Sounds at start-up, sleep and power off.
+
+In 1.0 only: 1.1 has no start or power-off sounds, so this row is gone.
 
 More: [TV and HDMI](TV-and-HDMI.md) · [Screen Casting](Screen-Casting.md) · [Media Player](Media-Player.md).
 

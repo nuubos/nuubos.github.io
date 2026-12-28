@@ -102,3 +102,11 @@ html[data-theme='dark'] {
 }
 @media (max-width: 460px) { .chapter ul { grid-template-columns: minmax(0, 1fr); gap: 18px; } }
 @media (prefers-reduced-motion: reduce) { .home * { transition: none !important; } }
+
+/* The versions a guide page is about, and the mark on what is new in 1.1 */
+.versions { margin: 0 0 1rem; font-size: 0.85rem; color: #a9afb8; }
+.versions strong { display: inline-block; margin-right: 0.5rem; padding: 0.15rem 0.65rem; border-radius: 999px; background: #1d2a3f; color: #a9caff; font-weight: 600; }
+.v11 { display: inline-block; padding: 0 0.45em; border-radius: 0.35em; background: #72a8ff; color: #0c0e12; font-size: 0.78em; font-weight: 700; line-height: 1.5; }
+
+/* Picture tables have no header text: no empty row on top */
+.markdown thead:not(:has(th:not(:empty))) { display: none; }

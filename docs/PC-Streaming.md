@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # PC Streaming
 
 Play the games of your PC on the console, over your home Wi-Fi. A 5 GHz network and

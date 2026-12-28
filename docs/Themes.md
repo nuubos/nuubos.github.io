@@ -1,6 +1,10 @@
+---
+versions: '1.1'
+---
+
 # Themes
 
-> **New in 1.1 nightly 4.** On nuubOS 1.0 the look is chosen with [Moods](Moods.md)
+> On nuubOS 1.0 the look is chosen with [Moods](Moods.md)
 > (colours only). Your Moods keep working as themes.
 
 A theme changes the whole look of nuubOS, not only its colours: fonts, backgrounds,

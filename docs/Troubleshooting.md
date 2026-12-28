@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Troubleshooting
 
 ## The console does not start after flashing
@@ -5,12 +9,16 @@
 - Check `DEVICE=` in `nuubos.cfg` on the **NUUBOS_BOOT** partition: the name must
   match one of the [Supported Devices](Supported-Devices.md) (upper/lower case,
   spaces, quotes and Windows line endings do not matter).
-- The console freezes or restarts by itself: check that **Fast Startup** is off in
-  **Settings → System → EXPERIMENTAL**.
 - Black or garbled screen on an RG35XX/RG34XX/RG40XX: try the `-v2` or `-v6` variant
   of your device name.
 - Write the card again with Raspberry Pi Imager ([Installation](Installation.md)); try
   another card if it keeps failing.
+
+## The console freezes or restarts by itself
+
+Turn **Fast Startup** off in **Settings → System → EXPERIMENTAL** (it is on by default in
+1.1). The start takes a few seconds longer, because the console checks its memory every
+time. If it still happens, save a [diagnostic report](#diagnostic-report) and send it.
 
 ## The console does not charge
 
@@ -57,6 +65,7 @@ the default look, and a screen with:
 | Repair Settings | Fixes damaged settings files | Everything |
 | Reset User Profile | Resets the current user's preferences, controls and app settings, then restarts | Saves, states, screenshots, library |
 | Restore from Backup | See [Storage, SD2 and Backup](Storage-SD2-and-Backup.md#restoring) | — |
+| Reset RetroArch Settings (Reset Emulator Settings in 1.1) | Puts the current user's emulator options and remaps back to the defaults | Games, saves, states |
 | Factory Reset | Erases users, settings, Wi-Fi networks and Bluetooth pairings, then starts the setup wizard | Games, BIOS, saves |
 | Full Factory Reset | Like Factory Reset, and erases every user's saves, states, screenshots and app data | Games, BIOS |
 
@@ -81,7 +90,8 @@ removed, and it never contains games, saves or BIOS files. Attach it to your
 ## A game is slow
 
 Turn off Bezels and the CRT Effect for it, turn **Battery Saver** off in the Quick
-Menu, or try the other emulator. See
+Menu, or try the other emulator. <span class="v11">1.1</span> If a game looks wrong, set **Game
+Settings → Video Driver** to OpenGL. See
 [Systems and Emulators](Systems-and-Emulators.md#how-well-do-they-run).
 
 ## Wi-Fi drops or is slow

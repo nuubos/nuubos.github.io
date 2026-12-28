@@ -1,20 +1,26 @@
+---
+versions: '1.0+1.1'
+---
+
 # Home and Game Library
 
 ## Home
 
 | | |
 |---|---|
-| ![Recently Played](images/home_recent.png) | ![Systems & Collections](images/home_shelf.png) |
-| *Recently Played* | *Systems & Collections* |
+| ![Recently Played](images/home_recent.png) | ![Systems and Collections](images/home_shelf.png) |
+| *Recently Played* | *Systems and Collections* |
 
 
-Home has three rows. Move between them with up and down:
+Move between the rows of Home with up and down:
 
 - **Recently Played**: your last 15 games, with the cover, system, when you last
   played and for how long. The console starts here.
-- **Systems & Collections**: every system that has games, plus your collections.
+- **Systems**: every system that has games.
+- **Collections**: your own lists of games.
 - **Applications**: Files, Media, Moonlight, Steam Link, Netplay, [PortMaster](Ports-and-PortMaster.md),
-  Terminal and RetroArch (see below).
+  Terminal and RetroArch (see below). <span class="v11">1.1</span> [KOReader](KOReader.md) and the
+  [apps you add](External-Applications.md).
 
 Going past the last item of a row brings you back to the first (turn it off in
 **Settings → Library → Wrap Around Rows**).
@@ -35,6 +41,7 @@ connected controllers and a mute icon when the sound is off. Home can play backg
   any).
 - **Hold confirm**: **Start Game** opens. Choose **Start from the Beginning** or one
   of your save states, newest first.
+  <span class="v11">1.1</span> Each save shows its picture, and the top face button deletes it.
 - **Top face button**: **Game Details**.
 
 A game whose file is on an SD2 card that is not inserted shows as *Unavailable*.
@@ -51,8 +58,10 @@ Cover, description, year, genre, developer, players, rating, and your play time.
 Actions along the bottom (move with left/right):
 
 - **Play**
+- <span class="v11">1.1</span> **Start from the Beginning**, and **Start Game** with all your saves
+- <span class="v11">1.1</span> **Rename**: give the game your own name in the list
 - **Collections**: add or remove the game from collections
-- **Tags**: Backlog, Playing, Completed, 100%, Dropped, and Broken
+- **Tags**: Backlog, Playing, Completed, 100%, Dropped and Broken
 - **Game Settings**: emulator, picture, accuracy, resolution, frameskip and controls
   for this game only (see [Playing Games](Playing-Games.md#game-settings))
 - **Update** / **Advanced Search**: download its cover and information again, or
@@ -71,11 +80,13 @@ Actions along the bottom (move with left/right):
 
 
 Make your own lists: Game Details → **Collections** → New Collection. Collections
-appear in **Systems & Collections**. On a collection, the top face button opens its
+appear on Home, in their own row. On a collection, the top face button opens its
 management (rename, delete).
 
 In a system's or collection's game list, **L1 / R1** go to the previous or next
 system or collection, and **L2 / R2** move a page up or down.
+
+<span class="v11">1.1</span> Prefer names to covers? **Settings → Library → Game View → List**.
 
 ## Terminal and RetroArch
 
@@ -98,8 +109,8 @@ advanced options (see [Playing Games](Playing-Games.md#retroarchs-own-menu)).
 
 
 Press **Select** on Home. Search by title, or filter by system, collection, tag,
-decade, genre, number of players, or only games you have never played. **Surprise
-Me** picks a random game. Pressing Select on a system page searches only that system.
+decade, genre, number of players, or only games you have never played. **Random
+Game** picks one for you, **Random Unplayed Game** one you have never played. Pressing Select on a system page searches only that system.
 
 ## Play history on several consoles
 

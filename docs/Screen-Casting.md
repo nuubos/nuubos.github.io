@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Screen Casting
 
 Show the console's screen, with sound, on a TV or receiver on your Wi-Fi network.
@@ -15,8 +19,8 @@ During a game or a stream only low-delay receivers are offered.
 
 | | |
 |---|---|
-| ![Quick Menu → Cast Screen](images/qm_cast_dropdown.png) | ![Settings → Display & Audio](images/connectivity_cast.png) |
-| *Quick Menu → Cast Screen* | *Settings → Display & Audio* |
+| ![Quick Menu → Cast Screen](images/qm_cast_dropdown.png) | ![Settings → Connectivity](images/connectivity_cast.png) |
+| *Quick Menu → Cast Screen* | *Settings → Connectivity* |
 
 ## Settings
 

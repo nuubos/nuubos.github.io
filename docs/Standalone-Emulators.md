@@ -1,6 +1,8 @@
-# Standalone Emulators
+---
+versions: '1.1'
+---
 
-*Since 1.1 Beacon nightly 4 ([Nightly Builds](Nightly-Builds.md)).*
+# Standalone Emulators
 
 Most systems run on RetroArch cores. Some systems also have a **standalone
 emulator**, the emulator's own program, which can be faster or more accurate
@@ -13,15 +15,15 @@ for some games. You can also **add your own emulator**.
 | PSP | `ppsspp_standalone` | PPSSPP's own program, same version as the core. **The default for PSP** |
 | Dreamcast, NAOMI, Atomiswave | `flycast_standalone` | Flycast's own program. **The default** since nightly 5. Old save states open in the previous core |
 
-It is picked like a core: open a game's **Settings → Emulator** (for one
-game), or the system's settings (for every game of that system), and choose
-the PPSSPP core if you prefer RetroArch. A game that needs RetroArch
+You choose it like any other emulator: **Game Details → Game Settings →
+Emulator** for one game, or **Settings → Gaming → System Settings** for every
+game of a system. Pick the core there if you prefer RetroArch. A game that needs RetroArch
 (netplay, RetroAchievements on) starts with the core by itself.
 
 PPSSPP renders with Vulkan by default. Its settings start from nuubOS's
 tested defaults; anything you change in its own menu (**Emulator Menu**)
-is kept. To go back to the defaults: **Settings → System → Reset Emulator
-Settings** (your saves and save states stay).
+is kept. To go back to the defaults: **Settings → System → Recovery →
+Reset Emulator Settings** (your saves and save states stay).
 
 What works the same as with a core: save states and slots, resume, the Quick
 Menu (pause, save, load, reset, screenshot, fast forward), the bezel, the

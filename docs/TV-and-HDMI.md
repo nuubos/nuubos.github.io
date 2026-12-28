@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # TV and HDMI
 
 Connect the console to a TV with an HDMI cable: the picture and sound move to the TV
@@ -33,5 +37,7 @@ skipped when a TV is connected), and treats the missing battery as normal.
 - If the TV was off or in standby when you plugged the console in, nuubOS retries
   until the TV answers. If the TV still shows a low resolution or no sound, unplug
   and plug the cable again.
+- <span class="v11">1.1</span> An HDMI adapter that works only while charging: turn on [Power HDMI Adapters](Settings-System.md#power-hdmi-adapters).
+- <span class="v11">1.1</span> An old CRT TV behind an adapter: choose 480i or 576i in [TV Signal](Settings-System.md#tv-signal).
 - Bezels and the CRT effect cost performance on a TV: if a game is slow, turn them
   off for that game.

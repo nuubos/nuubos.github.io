@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Installation
 
 You need:
@@ -13,12 +17,15 @@ safe, or back it up, so you can go back to it.
 
 ## 1. Download
 
-Open the [download page](https://sourceforge.net/projects/nuubos/files/) and download
-`nuubOS-<version>-anbernic-h700.img.xz` from the newest version folder (for example
-`v1.0.0`; the `channel-…` and `sources` folders are for the consoles and the license). Stable
-releases are also on the [GitHub Releases page](https://github.com/baf93/nuubOS/releases).
+Use the download buttons on the [home page](https://nuubos.github.io/): **1.0** if you want
+the stable version, **1.1 nightly** if you like to try new things first
+([what is the difference?](Releases.md#channels)). You get one file ending in
+`-anbernic-h700.img.xz`, the same for every console.
 
-Optional: check the download against `SHA256SUMS` from the same release.
+Older versions are on the
+[SourceForge page](https://sourceforge.net/projects/nuubos/files/), one folder each.
+
+Optional: check the download against `SHA256SUMS`, in the same SourceForge folder.
 
 ```
 sha256sum -c SHA256SUMS --ignore-missing          # Linux
@@ -56,8 +63,7 @@ certutil -hashfile nuubOS-...img.xz SHA256        # Windows: compare by eye
 
    Some models were sold with a newer screen and have their own name ending in `-v2`
    or `-v6`, for example `rg40xx-v-v2` for newer RG40XX-V units. If the screen stays
-   black (or shows garbled colours) while you hear the boot music and the lights come
-   on, switch the console off and use the variant name: see
+   black (or shows garbled colours) while the console is on, switch the console off and use the variant name: see
    [Which variant do I have?](Supported-Devices.md#which-variant-do-i-have). Choosing the
    wrong variant does not harm the console.
 

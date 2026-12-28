@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Updates
 
 nuubOS updates itself over Wi-Fi from **Settings → System → Software Update**. You

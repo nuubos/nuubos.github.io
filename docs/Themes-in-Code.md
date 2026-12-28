@@ -1,6 +1,10 @@
+---
+versions: '1.1'
+---
+
 # Themes in Code
 
-> **New in 1.1 nightly 4.** The theme format is still a preview until the first
+> The theme format is still a preview until the first
 > 1.1 release candidate, so small things may change. After that it is frozen: a theme
 > made then keeps working in every later version.
 

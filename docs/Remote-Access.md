@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Remote Access
 
 All remote services are **off by default**. Turn them on in **Settings →
@@ -21,12 +25,27 @@ Turn on **File Sharing (SMB)**. From your computer, open:
 User `root`, the device password. You see the internal storage (USERDATA): `roms`,
 `bios`, `music`, `videos`, `users` (saves, states, screenshots per user).
 
+<span class="v11">1.1</span> While an SD2 card is in, it has its own shared folder: `\\<console address>\SD2`.
+
 ## SSH and SFTP
 
 Turn on **SSH**. Then `ssh root@<console address>` with the device password. SFTP
 (FileZilla, WinSCP, Cyberduck) works with the same login and opens in the internal
 storage. You can add public keys from the [Web Control Panel](Web-Control-Panel.md)
 (Connectivity → SERVICES → SSH Keys) to sign in without the password.
+
+## USB cable
+
+<span class="v11">1.1</span> Turn on **USB File Transfer (MTP)** in the same section and connect the console to
+the computer with a USB cable. The console appears like a phone does: open it and copy
+games and files to the internal storage or to the SD2 card. No password and no Wi-Fi
+needed.
+
+## From outside your home
+
+**Tailscale** (or <span class="v11">1.1</span> **ZeroTier**) puts the console in a private network with your
+other devices, so the services above also answer when you are away. See
+[Connectivity](Settings-Connectivity.md#tailscale).
 
 ## Network folders
 

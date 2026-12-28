@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Nightly and RC Notes
 
 What changed in each **nightly** and **release candidate**, the newest first. These are

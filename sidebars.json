@@ -251,6 +251,11 @@
         },
         {
           "type": "doc",
+          "id": "KOReader",
+          "label": "KOReader"
+        },
+        {
+          "type": "doc",
           "id": "External-Applications",
           "label": "External Applications"
         }

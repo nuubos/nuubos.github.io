@@ -1,9 +1,17 @@
+---
+versions: 'all'
+---
+
 # License
 
 nuubOS is **free and open-source software** under the
 [GNU General Public License, version 3 or later](https://github.com/baf93/nuubOS/blob/main/LICENSE)
 (GPL-3.0-or-later), from 1.0.0-rc.5 on.
 
+- nuubOS does not include games, BIOS files or any other copyrighted material, and is
+  against piracy. You add your own, legally obtained.
+- nuubOS is **never** sold or distributed with copyrighted games or BIOS files. Any
+  commercial device sold pre-loaded with games using the nuubOS name is **unauthorized**.
 - You may use, study, change and share nuubOS for any purpose.
 - If you share nuubOS or a changed version, you must make its complete source code
   available under the same license.

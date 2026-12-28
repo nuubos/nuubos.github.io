@@ -1,3 +1,7 @@
+---
+versions: 'all'
+---
+
 # Release Notes
 
 What changed in each **stable** version, the newest first. The console shows the same

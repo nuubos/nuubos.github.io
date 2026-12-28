@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Power
 
 <sub>[Settings](Settings.md) › Power</sub>
@@ -6,41 +10,47 @@
 
 ![Power](images/power.png)
 
-Battery life, sleep and charging.
+Battery life, sleep and charging. A faster start is in [System → Fast Startup](Settings-System.md#fast-startup).
 
 ## ENERGY SAVING
 
-**Battery Saver**
-: On: lower CPU speed, slower and dimmer lights. The battery lasts longer, but heavy games (N64, PSP, Dreamcast) may slow down. Off (default): full speed when a game needs it. The same switch is in the Quick Menu.
+### Battery Saver
 
-**Automatic Battery Saver**
-: Turns Battery Saver on by itself when the battery gets low: choose the level (10 to 50 %) or Off. When it is active, the Battery Saver row shows it underneath.
+On: lower CPU speed, slower and dimmer lights. The battery lasts longer, but heavy games (N64, PSP, Dreamcast) may slow down. Off (default): full speed when a game needs it. The same switch is in the Quick Menu.
 
-**HyperSleep**
-: On (default): sleep uses almost no battery; wake the console with the **power button**. Off: START and the lid also wake it, but sleep uses more battery.
+### Automatic Battery Saver
 
-**Fast Startup**
-: On (default since 1.1 nightly 5): Home is there about 2 seconds after you turn the console on.
+Turns Battery Saver on by itself when the battery gets low: choose the level (10 to 50 %) or Off. When it is active, the Battery Saver row shows it underneath.
 
-**Hold Power to Turn On**
-: How long to hold the power button to turn the console on (1.1 nightly 5).
+### HyperSleep
 
-**Press Power to Sleep**
-: On (default): a short press on the power button puts the console to sleep; hold it for the power menu. Off: the power button opens the power menu.
+On (default): sleep uses almost no battery; wake the console with the **power button**. Off: **Start** wakes it too, but sleep uses more battery. For the lid see [Open Lid to Wake](Settings-System.md#open-lid-to-wake).
 
-**Sleep After**
-: How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
+### Press Power to Sleep
+
+On (default): a short press on the power button puts the console to sleep; hold it for the power menu. Off: the power button opens the power menu.
+
+### Hold Power to Turn On
+
+<span class="v11">1.1</span> How long to hold the power button to turn the console on (default 512 ms). Shorter starts sooner; longer avoids starting it by accident.
+
+### Sleep After
+
+How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
 
 ## BATTERY
 
-**Charge**
-: Battery level and whether it is charging. "No battery" when the console runs without one, for example as a TV box.
+### Charge
 
-**Battery Health**
-: The battery's condition as the charger chip reports it (Good, hot, cold...).
+Battery level and whether it is charging. "No battery" when the console runs without one, for example as a TV box.
 
-**Charge Limit** (on consoles whose charger supports it)
-: Stops charging at 80, 85, 90 or 95 % (default Off: charges to 100 %). Use it if the console is often plugged in: a battery kept below full lasts more years.
+### Battery Health
+
+The battery's condition as the charger chip reports it (Good, hot, cold...).
+
+### Charge Limit
+
+On consoles whose charger supports it. Stops charging at 80, 85, 90 or 95 % (default Off: charges to 100 %). Use it if the console is often plugged in: a battery kept below full lasts more years.
 
 ## ACCESSORY BATTERIES
 

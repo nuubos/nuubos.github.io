@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # First Boot and Setup
 
 On the first start, after the partitions are created, nuubOS opens a short setup
@@ -26,16 +30,18 @@ your BIOS files, then restarts. See [Storage, SD2 and Backup](Storage-SD2-and-Ba
 1. **Language.** "Welcome" rolls in many languages. Move left and right to pick
    yours, then confirm. nuubOS has 29 languages. The language is also a per-user
    setting you can change later.
-2. **Date & Time.** Choose your time zone. With **Automatic Time** on, the clock is
+2. <span class="v11">1.1</span> **Which button confirms?** Press the button you want to confirm with; the other
+   one goes back. You can change it later in **Settings → Controllers & Input**.
+3. **Date & Time.** Choose your time zone. With **Automatic Time** on, the clock is
    set from the Internet once Wi-Fi works; otherwise set the date and time by hand.
    The time zone also sets the Wi-Fi radio rules of your country.
-3. **Wi-Fi** (you can skip it). Pick your network and type the password with the
+4. **Wi-Fi** (you can skip it). Pick your network and type the password with the
    on-screen keyboard, or use **Connect with WPS** and press the WPS button on your
    router.
-4. **Users.** Create at least one user: a name and a picture. With two or more
+5. **Users.** Create at least one user: a name and a picture. With two or more
    users, choose whether the console asks who is playing at every start, or starts
    a default user.
-5. **Ready.** Confirm, and Home opens.
+6. **Ready.** Confirm, and Home opens.
 
 ## Next steps
 

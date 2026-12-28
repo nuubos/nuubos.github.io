@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Grand Tour
 
 A walk through nuubOS, one screen at a time, in the order you meet them. Each stop
@@ -21,7 +25,7 @@ the one to press filled in. *Bottom button* = the one nearest to you. Full list:
 
 With more than one user, the console asks who is playing when it starts (or goes
 straight to the boot user, if you set one). Each user has their own saves, history,
-language, Mood and controls.
+language, theme and controls.
 
 - **Move** and **confirm** to pick a user.
 - Switch later from the Quick Menu: **Switch User**.
@@ -102,7 +106,7 @@ row of buttons:
 |---|---|
 | **Play** | Start the game |
 | **Collections** | Add it to or remove it from collections |
-| **Tags** | Backlog, Playing, Completed, Mastered, Dropped, Broken... |
+| **Tags** | Backlog, Playing, Completed, 100%, Dropped, Broken |
 | **Game Settings** | Emulator, picture, accuracy, resolution, frameskip and controls for this game only |
 | **Get / Update Metadata** | Download cover and details again |
 | **Advanced Search** | The name, system and cover region used to look the game up, if the match was wrong |
@@ -139,7 +143,7 @@ The game pauses and waits.
   screenshot, performance overlay, quit.
 - **DISPLAY & AUDIO**: volume and audio output, brightness, cast the screen.
 - **USER**: switch user (not during a game).
-- **SYSTEM**: Battery Saver on/off, sleep, reboot, power off.
+- **SYSTEM**: Battery Saver on/off, sleep, restart, power off. <span class="v11">1.1</span> Wi-Fi and Bluetooth on/off.
 
 More: [Quick Menu](Quick-Menu.md).
 
@@ -156,6 +160,8 @@ More: [Quick Menu](Quick-Menu.md).
 
 **[PortMaster](Ports-and-PortMaster.md)** installs ports, PC games and engines made for handhelds; they appear under the **Ports** system.
 
+<span class="v11">1.1</span> **[KOReader](KOReader.md)** reads books and comics, and you can [add your own apps](External-Applications.md).
+
 **Terminal** opens a command line on the console, and **RetroArch** opens RetroArch's own menu without a game ([Home and Game Library](Home-and-Game-Library.md#terminal-and-retroarch)).
 
 ---
@@ -170,12 +176,12 @@ that apply to everyone.
 
 | Category | Inside |
 |---|---|
-| [General](Settings-General.md) | Profile, language, Mood, users, date and time, keyboard |
+| [General](Settings-General.md) | Profile, language, theme (Mood in 1.0), users, date and time, keyboard |
 | [Connectivity](Settings-Connectivity.md) | Wi-Fi, Bluetooth, screen casting, SSH, file sharing, web panel, Tailscale |
 | [Controllers & Input](Settings-Controllers-and-Input.md) | Players, remapping, Confirm/Back swap, game hotkeys, vibration, RGB lights |
 | [Gaming](Settings-Gaming.md) | System Settings, picture position, bezels, CRT, save slots, Syncthing, achievements, overlay |
 | [Library](Settings-Library.md) | Scan for games, covers and info, BIOS files, cheats |
-| [Display & Audio](Settings-Display-and-Audio.md) | Brightness, audio output, volume, sounds |
+| [Display & Audio](Settings-Display-and-Audio.md) | Brightness, text size, audio output, volume, sounds |
 | [Power](Settings-Power.md) | Battery Saver, sleep, HyperSleep, power button, charge limit, battery |
 | [System](Settings-System.md) | Storage (data and ports on SD2), updates, information, backup, recovery, reset, experimental features |
 

@@ -1,19 +1,18 @@
+---
+versions: '1.0+1.1'
+---
+
 # Known Issues
 
-What is known not to work, or not to be tested yet, in **nuubOS 1.0 "Atlas"**. Fixes
-come as 1.0.x updates; the [Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md)
-shows their status and what 1.1 "Beacon" brings. Please report anything else in the
+What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
+[nightlies](Nightly-Builds.md), then in the next stable release, 1.1.0. The
+[Roadmap](https://github.com/baf93/nuubOS/blob/main/ROADMAP.md) shows their status. Please report anything else in the
 [issue tracker](https://github.com/baf93/nuubOS/issues) or on
 [Discord](https://discord.gg/VHfUANfVvX), with a diagnostic report (**Settings → System
 → Troubleshooting → Diagnostics**).
 
 ## Devices
 
-- Only the **RG40XX-V** (both screen versions), **RG CubeXX** and **RG35XX Pro** have been tested; the
-  **RG SP**, **RG35XX H**, **RG35XX SP** and **RG40XX H** are tested by the community. Every other
-  model is expected to work but is untested: lid, rotated screen (RG28XX), 720x480
-  screen (RG34XX), sticks and lights may need fixes.
-- RG35XX Pro: brightness control (new backlight driver) is untested.
 - RG28XX: some units show no picture
   ([#50](https://github.com/baf93/nuubOS/issues/50)).
 - RG34XX SP: on some units Wi-Fi does not connect.
@@ -25,11 +24,9 @@ shows their status and what 1.1 "Beacon" brings. Please report anything else in 
 
 ## Stability
 
-- Random freezes or restarts on some consoles (clamshells in particular) went away
-  with **Fast Startup** off, the default since RC 3 (**Settings → System → EXPERIMENTAL**).
-- Rare whole-console freezes or restarts during long, heavy Wi-Fi transfers or
-  heavy games came from a memory voltage set too low on every supported model; fixed
-  in RC 4. If you still see one, note what you were doing and report it.
+- If your console freezes or restarts by itself, turn **Fast Startup** off
+  (**Settings → System → EXPERIMENTAL**). It is off by default in 1.0 and on by default
+  in 1.1. If it still happens, note what you were doing and report it.
 - Restarting the interface while a game runs (for example after a crash) can leave
   the game running invisibly; restart the console.
 
@@ -40,12 +37,7 @@ shows their status and what 1.1 "Beacon" brings. Please report anything else in 
   Game Settings.
 - Nintendo DS: graphics glitches in some games
   ([#34](https://github.com/baf93/nuubOS/issues/34)).
-- Arcade: some CPS games show a wrong name in the library.
 - Covers and game info: some PlayStation games are not found.
-- Covers from libretro thumbnails: the libretro thumbnail server is not answering at
-  the moment, so the libretro source finds no covers. ScreenScraper and TheGamesDB
-  are not affected.
-
 - PSP: heavy 3D games draw fewer frames (they keep full game speed); right after
   loading, a heavy scene can take a few seconds to settle.
 - Nintendo 64: some games run below full speed; homebrew built with recent libdragon
@@ -55,34 +47,41 @@ shows their status and what 1.1 "Beacon" brings. Please report anything else in 
   one frame later than the others.
 - On a TV, Saturn and Dreamcast games are drawn at a lower resolution than the
   other systems (540 and 480 lines), to keep them at full speed.
-- Commodore 64/128, Plus/4 and VIC-20 now need their ROM files, which are no longer
-  bundled (see [BIOS Files](BIOS-Files.md)).
+- Commodore 64/128, Plus/4 and VIC-20 need ROM files that nuubOS does not include (see [BIOS Files](BIOS-Files.md)).
 - Achievement unlocks show RetroArch's own popup, not a nuubOS notification.
 - Closing a game from RetroArch's own menu skips nuubOS's automatic save state.
 - Rumble: controllers whose Linux driver has no rumble support (for example some
   8BitDo pads over Bluetooth) do not rumble.
 - Netplay works only on the local network.
-- 32-bit ports (many PortMaster ports) do not run yet: they come with 1.1 "Beacon".
-  Some 3D scenes of native ports can stop with GPU errors
-  ([#44](https://github.com/baf93/nuubOS/issues/44)). The PortMaster file patcher's
-  animated background shakes ([#40](https://github.com/baf93/nuubOS/issues/40)).
-- Ports made for X11 only do not start yet. With an Xbox-style controller, A and B
-  are swapped in ports (they follow the console's labels).
+- The PortMaster file patcher's animated background shakes
+  ([#40](https://github.com/baf93/nuubOS/issues/40)).
+- With an Xbox-style controller, A and B are swapped in ports (they follow the
+  console's labels).
   See [Ports and PortMaster](Ports-and-PortMaster.md).
 
 ## Streaming, media, casting
 
-- Moonlight and Steam Link were tested with test streams; tests with real Sunshine
-  hosts and Steam PCs are still in progress.
-- Jellyfin: plain `http://` only; not yet tested against many servers.
-- Screen casting needs testing with more receivers (Chromecast, Windows Miracast,
-  DLNA TVs).
+- Jellyfin: plain `http://` addresses only.
+- Screen casting does not work with every TV yet. If yours fails, tell us the model.
 
 ## Other
-
-- Web Administration: the Audio page can fail in the first seconds after the console
-  starts; open it again a moment later.
 
 - Translations: most of the 29 languages were written by machine and need review by
   native speakers. Corrections are welcome.
 - No right-to-left languages yet (Arabic, Hebrew, Persian).
+
+## Fixed in 1.1
+
+These happen in 1.0 only. They are fixed in the 1.1 nightlies and will be in 1.1.0:
+
+- 32-bit ports (many PortMaster ports) and ports made for X11 do not run.
+- Some 3D scenes of ports stop with GPU errors
+  ([#44](https://github.com/baf93/nuubOS/issues/44)).
+- Some CPS arcade games show a wrong name in the library.
+- The charge limit is not always respected.
+- After sleep, Wi-Fi reconnects to a network you disconnected from.
+- **Get More Emulators** in a system's settings closes without doing anything; it works
+  from a game's settings.
+- On some long-used consoles an update restarts into the old version. If yours does,
+  make a backup, flash the new image and restore the backup.
+- Web Administration: the Audio page can fail in the first seconds after a start.

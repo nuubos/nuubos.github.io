@@ -58,7 +58,7 @@ export default {
           {label: 'Privacy', to: '/docs/Privacy'},
           {label: 'License', to: '/docs/License'}]},
       ],
-      copyright: 'nuubOS is free software under the GPL-3.0-or-later. It is an independent project, not affiliated with Anbernic or any game company.',
+      copyright: 'nuubOS is free software under the GPL-3.0-or-later. It is an independent project, not affiliated with Anbernic or any game company. nuubOS does not include games, BIOS files or any other copyrighted material, and is against piracy. If you find nuubOS preinstalled on a device for sale, that device is not authorized.',
     },
   },
 };

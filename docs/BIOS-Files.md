@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # BIOS Files
 
 Some systems need the original console's firmware ("BIOS") to run. nuubOS never
@@ -98,5 +102,5 @@ hangs there on a white screen, for every game. To fix it:
 1. Turn **Settings → Gaming → Console Boot Screens** off, or remove `firmware.bin`
    from the `bios` folder (or replace it with one dumped from a DS / DS Lite).
 2. If you quit a game while it was stuck, it may have saved its state on that white
-   screen: start the game fresh (Game Details → **Start from the Beginning**)
+   screen: start the game fresh (hold confirm on it → **Start from the Beginning**)
    instead of continuing.

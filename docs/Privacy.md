@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Privacy
 
 nuubOS is a local console. Booting, the game library, emulation, saves, settings,
@@ -13,10 +17,11 @@ The console uses the network only for features you turn on or start:
 | Game metadata and covers | Only when you ask | Game file name (and, for ScreenScraper, size and checksums) to the source you chose |
 | RetroAchievements | After you sign in, during games | Your user name, token, game and unlocks |
 | Moonlight / Steam Link | While you use them | The stream with your PC |
-| Downloads you start | Steam Link, more emulators, cheat collection, Miracast encoder | The request for the file |
+| Downloads you start | Steam Link, PortMaster and its ports, KOReader, Tailscale, more emulators, cheat collection, Miracast encoder | The request for the file |
 | Screen Casting, Netplay | While you use them | Local network only |
 | Remote services (SSH, SMB, Web) | Off by default; local network only | What you transfer |
 | Jellyfin, network folders | After you sign in or connect | Requests to your own server |
+| Tailscale, ZeroTier | Only if you turn them on | What they need to connect your own devices, to their servers |
 | Syncthing | Only if you enable it; local network by default | Your chosen folders, only to your own devices |
 
 Passwords are never stored for RetroAchievements (only a token). Credentials are

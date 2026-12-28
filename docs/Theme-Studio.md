@@ -1,6 +1,10 @@
+---
+versions: '1.1'
+---
+
 # Theme Studio
 
-> **New in 1.1 nightly 4, first beta.** Some things will be rough: tell me on the
+> **First beta.** Some things will be rough: tell me on the
 > [Discord community](https://discord.gg/VHfUANfVvX) or in
 > [GitHub Issues](https://github.com/baf93/nuubOS/issues).
 

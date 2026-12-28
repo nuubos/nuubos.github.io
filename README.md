@@ -17,3 +17,10 @@ Preview on http://localhost:3000 (needs only Docker):
 ```
 
 A push to `main` builds and publishes the site (`.github/workflows/deploy.yml`).
+
+## Versions in the guide
+
+Every page in `docs/` starts with the nuubOS versions it is about; the build stops if it is missing:
+
+- `versions: 'all'`, `'1.0'`, `'1.0+1.1'` or `'1.1'` (the labels are in `src/theme/DocVersionBadge/index.js`).
+- In a `'1.0+1.1'` page, put `<span class="v11">1.1</span>` in front of what 1.0 does not have.

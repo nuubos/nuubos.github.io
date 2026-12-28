@@ -80,7 +80,7 @@ export default function Home() {
           <p>You need a microSD card (8 GB or more) and a computer.</p>
           <Downloads />
           <p><Link to="/docs/Installation">How to install</Link>, <Link to="/docs/Updates">how to update</Link>, or <Link href={discord}>ask on Discord</Link>.</p>
-          <p className="legal">nuubOS does not include games or BIOS files. You add your own, legally obtained. The source code is on <Link href={github}>GitHub</Link>.</p>
+          <p className="legal">nuubOS does not include games, BIOS files or any other copyrighted material, and is against piracy. You add your own, legally obtained. nuubOS is free: if you find it preinstalled on a device for sale, that device is not authorized. The source code is on <Link href={github}>GitHub</Link>.</p>
         </section>
 
         <p className="band credits">Screenshots show free homebrew games under their own licenses: Tobu Tobu Girl and Tobu Tobu Girl Deluxe by Tangram Games (<Link href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</Link>), µCity by Antonio Niño Díaz (GPL-3.0+), Libbet and the Magic Floor (zlib), Concentration Room and Thwaite (GPL-3.0+) by Damian Yerrick. Music: Kevin MacLeod, incompetech.com (CC BY 4.0).</p>

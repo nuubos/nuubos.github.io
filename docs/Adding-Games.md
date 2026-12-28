@@ -1,6 +1,10 @@
+---
+versions: '1.0+1.1'
+---
+
 # Adding Games
 
-nuubOS does not include games. Use only games you own or that are free to share
+nuubOS does not include games and is against piracy. Use only games you own or that are free to share
 (homebrew).
 
 ## Where games go
@@ -39,10 +43,12 @@ Pick whichever is easiest:
 3. **Over the network as a shared folder.** Turn on **File Sharing (SMB)** and open
    `\\<console address>\nuubOS` from your computer (user `root`, the password shown
    in Settings). Or use SFTP. See [Remote Access](Remote-Access.md).
-4. **Card in your computer.** Copy into `roms/<system>/` on the USERDATA partition
+4. <span class="v11">1.1</span> **With a USB cable.** Turn on **Settings → Connectivity → USB File Transfer (MTP)**
+   and copy from your computer. See [Remote Access](Remote-Access.md#usb-cable).
+5. **Card in your computer.** Copy into `roms/<system>/` on the USERDATA partition
    (exFAT, readable on Windows, macOS and Linux), or onto the SD2 card.
 
-After copying with methods 3 or 4, run **Settings → Library → Scan for New Games**
+After copying with methods 3, 4 or 5, run **Settings → Library → Scan for New Games**
 (methods 1 and 2 scan by themselves; the console also scans at every start).
 
 ## Files that need care
@@ -61,8 +67,13 @@ After copying with methods 3 or 4, run **Settings → Library → Scan for New G
 - **Arcade**: put `.zip` sets in the folder of the emulator they are made for
   (`fbneo`, `mame` for MAME 2003-Plus 0.78 sets, `neogeo`, `cps1`/`cps2`/`cps3`).
   A set made for another MAME version may not start.
+- <span class="v11">1.1</span> **ScummVM**: copy each game as a plain folder into `roms/scummvm`. nuubOS recognises
+  it by itself.
 - **`.zip` files loose in `roms/`** are ignored: nuubOS cannot tell which system they
   belong to. Put them in a system folder.
+- <span class="v11">1.1</span> **Regional and hack folders** (`famicom`, `snes-hacks`, `gbahacks`...) belong to
+  their main system. To see them as separate sections, turn on **Settings → Library →
+  Separate Regional and Hack Folders**.
 
 ## Cover art and game information
 

@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Web Control Panel
 
 Manage the console from a computer or phone browser on the same network: add games
@@ -27,7 +31,9 @@ and BIOS files, browse files, and change almost every setting.
 - **Settings**: the same categories as on the console, System Settings included.
 - **SSH Keys** (Connectivity → SERVICES): add your public keys for password-less SSH.
 
-The pages use your Mood's colours and the console user's language. Things that need
+- <span class="v11">1.1</span> **Theme Editor**: make and change themes with the [Theme Studio](Theme-Studio.md).
+
+The pages use the colours of your theme (or Mood) and the console user's language. Things that need
 the console's buttons (controller remapping, the input tester) are only on the
 console.
 

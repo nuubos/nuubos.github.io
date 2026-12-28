@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Gaming
 
 <sub>[Settings](Settings.md) › Gaming</sub>
@@ -10,46 +14,75 @@ How your games play, save and look. Every user has their own. The library, cover
 
 ## GAMING
 
-**System Settings**
-: Emulator, picture, accuracy, resolution, frameskip and controls for **all the games of a system** at once. A game with its own Game Settings keeps them. See [Playing Games](Playing-Games.md#system-settings).
+### System Settings
+
+Emulator, picture, accuracy, resolution, frameskip and controls for **all the games of a system** at once. A game with its own Game Settings keeps them. See [Playing Games](Playing-Games.md#system-settings).
 
 ## PICTURE
 
-**Picture Position**
-: Where the game sits when it does not fill the screen: **Top**, **Center** (default) or **Bottom**.
+### Picture Position
 
-**Bezels**
-: A decorative frame around games that do not fill the whole screen.
+Where the game sits when it does not fill the screen: **Top**, **Center** (default) or **Bottom**.
 
-**CRT Effect**
-: Soft scanlines, like an old TV, for the consoles that were played on TVs.
+### Bezels
+
+A decorative frame around games that do not fill the whole screen.
+
+### CRT Effect
+
+Soft scanlines, like an old TV, for the consoles that were played on TVs. On by default in 1.0, off by default in 1.1.
+
+<span class="v11">1.1</span> For handheld consoles there is an **LCD Grid** filter: choose it in Game Settings or System Settings → **Video Filter**.
 
 ## SAVES
 
 ![Gaming: saves](images/gaming_saves.png)
 
-**Save State Slots**
-: How many save slots a game has: 3, 5, 10, 20, 50 or 99.
+### Save State Slots
 
-**Rotate Save Slots**
-: On (default): each save goes to the next slot, so you never overwrite an older save by mistake; after the last slot it starts again from slot 0. Off: you choose the slot yourself.
+How many save slots a game has: 3, 5, 10, 20, 50 or 99.
 
-**Syncthing**
-: Keeps your saves and save states the same on all your consoles and your computer, without any cloud. See [Syncthing](Syncthing.md).
+### Rotate Save Slots
+
+On (default): each save goes to the next slot, so you never overwrite an older save by mistake; after the last slot it starts again from slot 0. Off: you choose the slot yourself.
+
+### Save File Folders
+
+<span class="v11">1.1</span> How your in-game saves are grouped in folders: **By System** (default), **By Core**, **By Game Folder** or **One Folder**. Useful when you share saves with another firmware. Saves you already have are not moved.
+
+### Save State Folders
+
+<span class="v11">1.1</span> The same choice for save states.
+
+### Syncthing
+
+Keeps your saves and save states the same on all your consoles and your computer, without any cloud. See [Syncthing](Syncthing.md).
 
 ## EXTRAS
 
-**RetroAchievements**
-: Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward. **Offline Achievements** (on by default, not in Hardcore Mode): achievements unlocked without a connection are sent when you are back online.
+### RetroAchievements
 
-**Console Boot Screens**
-: Shows the console's original start-up logo when a game starts. Needs that console's BIOS file. Off by default.
+Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward. **Offline Achievements** (on by default, not in Hardcore Mode): achievements unlocked without a connection are sent when you are back online.
 
-**Performance Overlay**
-: Shows frame rate, CPU use, temperature and battery over the game. Useful to see if a game runs at full speed.
+### Console Boot Screens
 
-**RetroArch in the Quick Menu**
-: Off (default). On: the Quick Menu of a game gets a **RetroArch** row that opens RetroArch's own menu, for advanced options.
+Shows the console's original start-up logo when a game starts. Needs that console's BIOS file. Off by default.
+
+### Performance Overlay
+
+Shows frame rate, CPU use, temperature and battery over the game. Useful to see if a game runs at full speed.
+
+### RetroArch in the Quick Menu
+
+Off (default). On: the Quick Menu of a game gets a **RetroArch** row that opens RetroArch's own menu, for advanced options.
+
+### Only Important Notifications
+
+<span class="v11">1.1</span> While you play, only warnings such as low battery are shown.
+
+### Quick Menu on Sleep
+
+<span class="v11">1.1</span> Sleeping during a game opens the Quick Menu, so when you wake the console the game waits paused.
 
 Game Hotkeys (the **Menu + button** shortcuts) are in [Controllers & Input](Settings-Controllers-and-Input.md).
 

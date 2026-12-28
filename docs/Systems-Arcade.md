@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Arcade
 
 <sub>[Systems](Systems-and-Emulators.md) › Arcade</sub>
@@ -16,8 +20,8 @@ Arcade boards and the Neo Geo.
 | CPS-3 | `cps3`<br><sub>also cpsystem3, capcomcps3</sub> | **FinalBurn Neo** | zip, 7z | — |
 | Neo Geo | `neogeo`<br><sub>also neogeoaes, neogeomvs</sub> | **FinalBurn Neo** | zip, 7z | [Required](BIOS-Files.md#required) |
 | Neo Geo (Geolith) | `geolith` | **Geolith** | neo, zip | [Required](BIOS-Files.md#required) |
-| NAOMI | `naomi`<br><sub>also segnaomi, naomi2</sub> | **Flycast** | zip, 7z, lst, dat | [Required](BIOS-Files.md#required) |
-| Atomiswave | `atomiswave`<br><sub>also sammyatomiswave</sub> | **Flycast** | zip, 7z | [Required](BIOS-Files.md#required) |
+| NAOMI | `naomi`<br><sub>also segnaomi, naomi2</sub> | **Flycast** (1.1: standalone) | zip, 7z, lst, dat | [Required](BIOS-Files.md#required) |
+| Atomiswave | `atomiswave`<br><sub>also sammyatomiswave</sub> | **Flycast** (1.1: standalone) | zip, 7z | [Required](BIOS-Files.md#required) |
 
 ## Good to know
 

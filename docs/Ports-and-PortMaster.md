@@ -1,3 +1,7 @@
+---
+versions: '1.0+1.1'
+---
+
 # Ports and PortMaster
 
 **Ports** are PC games and game engines adapted to run on handhelds. nuubOS installs
@@ -33,6 +37,9 @@ and [Find a Game](Home-and-Game-Library.md).
 - The **Menu button** opens the [Quick Menu](Quick-Menu.md) over the port: the port
   pauses; **Quit Game** closes it. Over PortMaster's own screen the section is called
   **PORTMASTER**, with **Quit PortMaster**.
+- <span class="v11">1.1</span> Some ports have their own menu on the Menu button. Quick Menu → **Game Menu** opens
+  it. Or turn on **Hold Menu for Quick Menu**: a short press then goes to the port, and
+  a long press opens the Quick Menu.
 - **Sleep** keeps the port where it is. **Restart** and **Power Off** close it.
 - **Menu + Start** closes the port too.
 - Ports use the button names printed on the console (A on the right, B at the
@@ -56,9 +63,17 @@ A port that plays your own music or videos can be allowed to see them, one port 
 time: **Game Details → Music & Videos Access** (off by default). It can then read
 your music and videos, not change them.
 
-## Known limits
+## What works in each version
 
-- Ports made for X11 only do not start yet.
+| | 1.0 | 1.1 |
+|---|---|---|
+| 64-bit ports | Yes | Yes |
+| 32-bit ports | No | Yes, nothing to download |
+| Ports made for a desktop window (X11) | No | Most of them |
+| Screenshots with Menu + L2 | No | Yes |
+
+## Good to know
+
 - PortMaster shows "Device: unknown": that is expected.
 
 See also: [Known Issues](Known-Issues.md) · [Playing Games](Playing-Games.md).

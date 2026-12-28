@@ -1,3 +1,7 @@
+---
+versions: '1.1'
+---
+
 # Nightly Builds
 
 Nightlies are the newest work on the next nuubOS version, published as soon as it is

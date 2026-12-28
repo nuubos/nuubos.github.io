@@ -2,7 +2,7 @@
 export default [
   {
     id: 'games', title: 'Games', bg: '#0d0e10', ink: '#f1f2f4', img: 'start_game.png',
-    text: 'Pick a game and play. Every system comes already tuned for the H700.',
+    text: 'Pick a game and play. Every system comes already tuned for your console.',
     items: [
       ['Vulkan', 'Buttons respond faster than ever.', 'Playing-Games'],
       ['Standalone emulators', 'PPSSPP for PSP. Flycast for Dreamcast. Or bring your own.', 'Standalone-Emulators'],

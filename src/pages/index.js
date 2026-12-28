@@ -31,14 +31,14 @@ export default function Home() {
   const {github, discord} = useDocusaurusContext().siteConfig.customFields;
   const [t, setScreen] = useState(screens[0]);
   return (
-    <Layout description="nuubOS is a free, console-style operating system for Anbernic handhelds with the Allwinner H700 chip.">
+    <Layout description="nuubOS is a free, console-style operating system for retro gaming.">
       <Head><title>nuubOS: Small System. Big Adventures.</title></Head>
       <main className="home">
         <header className="band hero" style={{'--bg': t.bg, '--ink': t.ink, '--pop': t.pop}}>
           <div className="intro">
             <h1><Logo className="wordmark" /></h1>
             <p className="motto">Small System. Big Adventures.</p>
-            <p>A free operating system for Anbernic handhelds with the H700 chip.</p>
+            <p>A free operating system for retro gaming.</p>
             <Downloads />
             <p className="note">The pictures and features on this page are from 1.1. <Link to="/docs/Installation">How to install</Link></p>
           </div>
@@ -72,7 +72,7 @@ export default function Home() {
         <section className="band">
           <h2>Supported devices</h2>
           <ul className="devices">{devices.map((n) => <li key={n}>{n}</li>)}</ul>
-          <p>nuubOS runs on every Anbernic handheld with the H700 chip. Some models exist with two different screens: <Link to="/docs/Supported-Devices">check which one you have</Link>.</p>
+          <p>Today nuubOS runs on every Anbernic handheld with the H700 chip. More devices are on the way. Some models exist with two different screens: <Link to="/docs/Supported-Devices">check which one you have</Link>.</p>
         </section>
 
         <section className="band get">

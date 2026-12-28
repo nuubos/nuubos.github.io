@@ -6,7 +6,7 @@ https://nuubos.github.io
 - The guide is in `docs/`, its menu in `sidebars.json`. Corrections are welcome: use
   "Edit this page" on the site, or open a pull request here.
 - The home page is `src/pages/index.js`, its features are in `src/components/chapters.js`.
-- At every release: the buttons in `src/components/releases.js`, `docs/Releases.md`, and
+- At every release: the buttons in `src/components/releases.js` (one entry for each family of devices), `docs/Releases.md`, and
   the notes in `docs/Release-Notes.md` or `docs/Nightly-and-RC-Notes.md`.
 
 Preview on http://localhost:3000 (needs only Docker):

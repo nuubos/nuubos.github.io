@@ -30,6 +30,7 @@ const devices = ['RG28XX', 'RG34XX', 'RG34XX SP', 'RG35XX 2024', 'RG35XX H', 'RG
 export default function Home() {
   const {github, discord} = useDocusaurusContext().siteConfig.customFields;
   const [t, setScreen] = useState(screens[0]);
+  const [device, setDevice] = useState('');
   return (
     <Layout description="nuubOS is a free, console-style operating system for retro gaming.">
       <Head><title>nuubOS: Small System. Big Adventures.</title></Head>
@@ -39,7 +40,7 @@ export default function Home() {
             <h1><Logo className="wordmark" /></h1>
             <p className="motto">Small System. Big Adventures.</p>
             <p>A free operating system for retro gaming.</p>
-            <Downloads />
+            <Downloads device={device} onDevice={setDevice} />
             <p className="note">The pictures and features on this page are from 1.1. <Link to="/docs/Installation">How to install</Link></p>
           </div>
           <div className="stage">
@@ -78,7 +79,7 @@ export default function Home() {
         <section className="band get">
           <h2>Install nuubOS</h2>
           <p>You need a microSD card (8 GB or more) and a computer.</p>
-          <Downloads />
+          <Downloads device={device} onDevice={setDevice} />
           <p><Link to="/docs/Installation">How to install</Link>, <Link to="/docs/Updates">how to update</Link>, or <Link href={discord}>ask on Discord</Link>.</p>
           <p className="legal">nuubOS does not include games, BIOS files or any other copyrighted material, and is against piracy. You add your own, legally obtained. nuubOS is free: if you find it preinstalled on a device for sale, that device is not authorized. The source code is on <Link href={github}>GitHub</Link>.</p>
         </section>

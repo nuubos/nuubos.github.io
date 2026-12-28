@@ -110,3 +110,12 @@ html[data-theme='dark'] {
 
 /* Picture tables have no header text: no empty row on top */
 .markdown thead:not(:has(th:not(:empty))) { display: none; }
+
+/* Downloads: the device (asked only when there is more than one image), then the buttons */
+.downloads .device {
+  display: block; min-height: 48px; margin: 18px 0 12px; padding: 0 16px; border: 2px solid var(--ink); border-radius: 24px;
+  background: var(--bg); color: var(--ink); font: inherit; font-weight: 600; max-width: 100%;
+}
+.hero .downloads .device { margin-inline: auto; }
+.downloads .for { margin: 10px 0 0; font-size: .9rem; }
+.downloads .for a { color: inherit; font-weight: 700; text-decoration: underline; }

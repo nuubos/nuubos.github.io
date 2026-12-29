@@ -19,7 +19,7 @@ channel get it by themselves; from here on 1.1 only gets bug fixes.
   kept, and a backup is made before every update.
 - **On a new card**: on the
   [download page on SourceForge](https://sourceforge.net/projects/nuubos/files/)
-  open the newest `v1.1.0-nightly.<date>` folder, download the file ending in
+  open the newest `v1.1.0-…` folder, download the file ending in
   `-anbernic-h700.img.xz` and follow [Installation](Installation.md).
 
 A console on the nightly channel also gets the next stable release when it is newer

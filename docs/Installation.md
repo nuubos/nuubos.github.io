@@ -18,11 +18,11 @@ safe, or back it up, so you can go back to it.
 ## 1. Download
 
 Use the download buttons on the [home page](https://nuubos.github.io/): **1.0** if you want
-the stable version, **1.1 nightly** if you like to try new things first
+the stable version, **1.1 RC 1** if you like to try new things first
 ([what is the difference?](Releases.md#channels)). You get one file ending in
 `-anbernic-h700.img.xz`, the same for every console.
 
-Older versions are on the
+The files are also on the
 [SourceForge page](https://sourceforge.net/projects/nuubos/files/), one folder each.
 
 Optional: check the download against `SHA256SUMS`, in the same SourceForge folder.

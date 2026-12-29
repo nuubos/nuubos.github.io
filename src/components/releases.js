@@ -9,7 +9,7 @@ export default [
     id: 'h700', name: 'Anbernic handhelds (H700)', guide: '/docs/Supported-Devices',
     builds: [
       {label: 'Download 1.0', detail: 'Stable, 331 MB', href: `${sf}/v1.0.0/nuubOS-1.0.0-anbernic-h700.img.xz/download`},
-      {label: 'Download 1.1 Nightly 5', detail: 'For testers, 532 MB', href: `${sf}/v1.1.0-nightly.20261227/nuubOS-1.1.0-nightly.20261227-anbernic-h700.img.xz/download`},
+      {label: 'Download 1.1 RC 1', detail: 'Release candidate, 532 MB', href: `${sf}/v1.1.0-rc.1/nuubOS-1.1.0-rc.1-anbernic-h700.img.xz/download`},
     ],
   },
 ];

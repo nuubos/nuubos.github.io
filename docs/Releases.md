@@ -59,6 +59,7 @@ with any bug.
 | 0.5 nightly 2 (`v0.5-1792346944`) | 18 October 2026 | Nightly | [Nightly and RC Notes](Nightly-and-RC-Notes.md#05-nightly-2-build-1792346944-18-october-2026-tag-v05-1792346944) |
 | 0.5 nightly 1 (`v0.5-1792170322`) | 16 October 2026 | Nightly | [Nightly and RC Notes](Nightly-and-RC-Notes.md#05-nightly-1-build-1792170322-16-october-2026-tag-v05-1792170322) |
 
+Only the current versions can be downloaded; the older ones are kept here as notes.
 Before 1.0.0-rc.1 every build was called 0.5; the number after it is the build.
 
 Each release also has its licence material (`legal-info`, the sources of every

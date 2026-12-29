@@ -28,6 +28,9 @@ You see every installed theme with its picture. Each one has:
 - **Use**: put it on the console now.
 - **Delete**: only your own themes.
 
+Import a theme with the **Import** button, or copy its `.nuubtheme` file to
+`themes/inbox` on the card: it shows up in the list.
+
 Or start with **New From Scratch**: an empty screen with only the list of your games,
 you add the rest. Starting from a theme you like is usually quicker.
 
@@ -44,7 +47,9 @@ you add the rest. Starting from a theme you like is usually quicker.
 - **Left**: the **Ready-Made** pieces (Home's lists, clock, battery, Wi-Fi, user,
   controllers, volume, button hints, cover, game title and more), **Your Own** pieces
   (shapes, lines, stars, arrows, text, pictures) and the **Layers**.
-- **Middle**: the canvas, the screen as the console draws it.
+- **Middle**: the canvas, the screen as the console draws it, with your own games,
+  covers and systems. It opens in the shape of your console's screen; you can zoom and
+  go full screen.
 - **Right**: the settings of whatever you selected.
 - **Undo / Redo** (also Ctrl+Z and Ctrl+Y), **Sync with Console** and **Try on the
   Console**.
@@ -72,6 +77,11 @@ icons. **Reset to the Base Theme** undoes one part.
 - **Move and resize**: drag a piece, or the handles around it. Arrow keys nudge it,
   Shift + arrows move it more.
 - **Add**: drag a piece from the left onto the screen, or click it.
+- **Several pieces at once**: Shift + click. Move, align, space, copy, paste or lock them
+  together.
+- **Write a text** in place with a double click; the right button opens a menu.
+- **Move the Selection**, under the canvas, walks through the lists as on the console.
+  Hold **Before** to see the theme as it was when you opened it.
 - **Hide or delete**: the eye in **Layers** hides a piece, the bin deletes it (or the
   Delete key). Some parts must stay, for example the list of your systems on Home: the
   Studio tells you why.
@@ -133,8 +143,14 @@ your theme.
 
 ## 8. Save and share
 
-There is no save button: every change is kept on the console as you go. **Export**
-downloads your theme as one `.nuubtheme` file with everything inside. See
+There is no save button: every change is kept on the console as you go.
+
+**Versions** brings back an earlier state of the theme. The Studio keeps some by itself
+while you work, and you can save one with a name before a big change. Going back can be
+undone too.
+
+**Export** downloads your theme as one `.nuubtheme` file with its pictures, fonts and
+sounds inside. See
 [Themes](Themes.md#sharing-your-theme) to share it, and post a screenshot on Discord: I
 really want to see what you make!
 

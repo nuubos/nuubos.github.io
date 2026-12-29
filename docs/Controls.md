@@ -17,16 +17,27 @@ you.
 | Bottom face button | Confirm |
 | Right face button | Back (swap the two in **Settings → Controllers & Input → Swap Confirm/Back Buttons**) |
 | Top face button | Game Details (on a game), other page actions |
-| Left face button | Actions menu in Files and Media; on the keyboard, delete |
+| Left face button | Actions menu in Files and Media |
 | Select | Find a Game |
 | L2 / R2 | Switch tabs (for example Music and Video in Media); in game lists, a page up / down |
-| L1 / R1 | In game lists: previous / next system or collection |
+| L1 / R1 | In game lists: previous / next system or collection. In Settings, and in 1.1 also in Files, Find a Game, Game Details, Moonlight and Netplay: a page up / down |
 | Hold the bottom face button | On a game: **Start Game**, from the beginning or from a save state |
 | **Menu button** (M, sometimes labelled Function) | Open the [Quick Menu](Quick-Menu.md) |
-| Power, short press | Sleep (**Settings → Power → Press Power to Sleep**, on by default) |
+| Power, short press | Sleep. Change it in **Settings → Power → Power Button** (1.0: **Press Power to Sleep**) |
 | Power, hold | Power menu: Sleep, Restart, Power Off |
 
-On the on-screen keyboard, **Start** confirms the text.
+### On the on-screen keyboard
+
+The same everywhere, from the Wi-Fi password to the Terminal:
+
+| Button | Action |
+|---|---|
+| Bottom face button | Type the key |
+| Top face button | Shift: once for one capital, twice for Caps Lock |
+| Left face button | Delete |
+| L2 / R2 | Move the cursor |
+| Start | Done (Enter in the Terminal) |
+| Right face button | Close the keyboard |
 
 You can remap every control for each user: **Settings → Controllers & Input →
 Controllers**. The **Input Tester** shows what each button and stick sends (hold the
@@ -59,8 +70,8 @@ and B), see Game Settings → **Controls** in [Playing Games](Playing-Games.md#g
 
 ## Sleep and waking
 
-- Short press on Power → **Sleep** (with **Press Power to Sleep** off in
-  **Settings → Power**, the short press opens the power menu instead). Press Power to
+- Short press on Power → **Sleep** (**Settings → Power → Power Button** can
+  make it open the power menu instead, or in 1.1 turn the console off). Press Power to
   wake the console (with **HyperSleep** off, Start also wakes it).
 - On consoles with a lid, closing it puts the console to sleep (not while it is
   connected to a TV). Open it and press Power to wake it, or let the lid do it with

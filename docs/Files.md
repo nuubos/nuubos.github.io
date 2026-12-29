@@ -16,6 +16,7 @@ Files shows **two panels side by side**, like a classic file manager: you copy a
 move from one panel to the other.
 
 - **Left / Right**: choose the panel you work in (it is highlighted).
+- <span class="v11">1.1</span> **L1 / R1**: a page up or down.
 - **Up / Down**: move in the list. **Bottom button**: open a folder or a place.
 - **Right button**: go up one folder; at the top, back to Places.
 - **Top button**: mark a file or folder (marked items get a tick). Mark several to

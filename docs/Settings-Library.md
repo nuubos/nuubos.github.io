@@ -12,6 +12,8 @@ versions: '1.0+1.1'
 
 Your game library, its covers and information, and the files games need. These settings are the same for everyone on the console.
 
+> The page is shown as in 1.1. In 1.0 some rows are in another order.
+
 ## LIBRARY
 
 ### Scan for New Games
@@ -22,9 +24,7 @@ Looks for games you copied to the cards since the last time. The console also do
 
 Off (default): games whose file is missing, or that sit on an SD2 card that is not inserted, are hidden. On: they appear marked *Unavailable*, so you can see them or delete them from Game Details.
 
-### Wrap Around Rows
-
-On (default): on Home, going past the last item of a row returns to the first, and the other way round.
+## HOME SCREEN
 
 ### Game View
 
@@ -33,6 +33,10 @@ On (default): on Home, going past the last item of a row returns to the first, a
 ### Separate Regional and Hack Folders
 
 <span class="v11">1.1</span> Off (default): games in folders such as `famicom` or `snes-hacks` appear with their main system. On: each of those folders gets its own section.
+
+### Wrap Around Rows
+
+On (default): on Home, going past the last item of a row returns to the first, and the other way round.
 
 ## COVERS & INFO
 

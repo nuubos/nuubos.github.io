@@ -24,7 +24,7 @@ Warmer or cooler colours. Shown only on screens that support it.
 
 ### Night Light
 
-<span class="v11">1.1</span> Warmer colours for the evening: **Off**, **On**, or **Scheduled**. **Night Light Strength** sets how warm, **Night Light Starts** and **Night Light Ends** set the times for Scheduled. Shown only on screens that support it.
+<span class="v11">1.1</span> Warmer colours for the evening: **Off**, **On**, or **Scheduled**. **Night Light Strength** sets how warm, **Night Light Starts** and **Night Light Ends** set the times for Scheduled. The rows appear when they are needed. Shown only on screens that support it.
 
 ### Text Size
 

@@ -12,11 +12,17 @@ versions: '1.0+1.1'
 
 How your games play, save and look. Every user has their own. The library, covers and BIOS files are in [Library](Settings-Library.md).
 
+> The page is shown as in 1.1. In 1.0 some rows are in another order.
+
 ## GAMING
 
 ### System Settings
 
 Emulator, picture, accuracy, resolution, frameskip and controls for **all the games of a system** at once. A game with its own Game Settings keeps them. See [Playing Games](Playing-Games.md#system-settings).
+
+### RetroAchievements
+
+Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward. **Offline Achievements** (on by default, not in Hardcore Mode): achievements unlocked without a connection are sent when you are back online.
 
 ## PICTURE
 
@@ -33,6 +39,10 @@ A decorative frame around games that do not fill the whole screen.
 Soft scanlines, like an old TV, for the consoles that were played on TVs. On by default in 1.0, off by default in 1.1.
 
 <span class="v11">1.1</span> For handheld consoles there is an **LCD Grid** filter: choose it in Game Settings or System Settings → **Video Filter**.
+
+### Performance Overlay
+
+Shows frame rate, CPU use, temperature and battery over the game. Useful to see if a game runs at full speed.
 
 ## SAVES
 
@@ -58,31 +68,29 @@ On (default): each save goes to the next slot, so you never overwrite an older s
 
 Keeps your saves and save states the same on all your consoles and your computer, without any cloud. See [Syncthing](Syncthing.md).
 
-## EXTRAS
+## GAME SESSION
 
-### RetroAchievements
+![Gaming: game session](images/gaming_session.png)
 
-Sign in with your [RetroAchievements](https://retroachievements.org) account to unlock achievements in supported games. **Hardcore Mode** makes them worth more but turns off save states, cheats and fast forward. **Offline Achievements** (on by default, not in Hardcore Mode): achievements unlocked without a connection are sent when you are back online.
+### Continue Last Game at Start
+
+<span class="v11">1.1</span> Off (default). On: if you turn the console off with a game open, the next start opens that game again where you were. Press any button during the start to stay on Home. A restart always goes to Home.
 
 ### Console Boot Screens
 
 Shows the console's original start-up logo when a game starts. Needs that console's BIOS file. Off by default.
 
-### Performance Overlay
+### Quick Menu on Sleep
 
-Shows frame rate, CPU use, temperature and battery over the game. Useful to see if a game runs at full speed.
-
-### RetroArch in the Quick Menu
-
-Off (default). On: the Quick Menu of a game gets a **RetroArch** row that opens RetroArch's own menu, for advanced options.
+<span class="v11">1.1</span> Sleeping during a game opens the Quick Menu, so when you wake the console the game waits paused.
 
 ### Only Important Notifications
 
 <span class="v11">1.1</span> While you play, only warnings such as low battery are shown.
 
-### Quick Menu on Sleep
+### RetroArch in the Quick Menu
 
-<span class="v11">1.1</span> Sleeping during a game opens the Quick Menu, so when you wake the console the game waits paused.
+Off (default). On: the Quick Menu of a game gets a **RetroArch** row that opens RetroArch's own menu, for advanced options.
 
 Game Hotkeys (the **Menu + button** shortcuts) are in [Controllers & Input](Settings-Controllers-and-Input.md).
 

@@ -13,8 +13,8 @@ What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
 
 ## Devices
 
-- RG28XX: some units show no picture
-  ([#50](https://github.com/nuubos/nuubOS/issues/50)).
+- RG28XX: no picture in 1.0. 1.1 RC 1 has a fix, not confirmed on a console yet:
+  tell me if you try it ([#50](https://github.com/nuubos/nuubOS/issues/50)).
 - RG34XX SP: on some units Wi-Fi does not connect.
 - RG35XX SP: once, after a whole night of sleep, the console woke with no sound and a
   frozen game. If it happens to you, create a diagnostic report before restarting.
@@ -79,6 +79,9 @@ These happen in 1.0 only. They are fixed in the 1.1 nightlies and will be in 1.1
   ([#44](https://github.com/nuubos/nuubOS/issues/44)).
 - Some CPS arcade games show a wrong name in the library.
 - The charge limit is not always respected.
+- The battery percentage can jump, or be off right after a charge.
+- A Bluetooth controller paired with something else in the meantime never connects again.
+- A full card or a power cut while saving can damage the save.
 - After sleep, Wi-Fi reconnects to a network you disconnected from.
 - **Get More Emulators** in a system's settings closes without doing anything; it works
   from a game's settings.

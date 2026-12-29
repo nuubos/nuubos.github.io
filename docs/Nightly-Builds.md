@@ -9,7 +9,8 @@ ready. They are for curious testers: new features arrive here first, and so do n
 bugs. If you want things calm and stable, stay on the
 [current stable release](Releases.md).
 
-Right now the nightlies lead to **nuubOS 1.1 "Beacon"**.
+Right now the newest test version is **1.1 "Beacon" RC 1**. Consoles on the Nightly or RC
+channel get it by themselves; from here on 1.1 only gets bug fixes.
 
 ## Join the nightlies
 

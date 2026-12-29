@@ -12,6 +12,8 @@ versions: '1.0+1.1'
 
 Battery life, sleep and charging. A faster start is in [System → Fast Startup](Settings-System.md#fast-startup).
 
+> The page is shown as in 1.1. In 1.0 some rows are in another order.
+
 ## ENERGY SAVING
 
 ### Battery Saver
@@ -22,27 +24,32 @@ On: lower CPU speed, slower and dimmer lights. The battery lasts longer, but hea
 
 Turns Battery Saver on by itself when the battery gets low: choose the level (10 to 50 %) or Off. When it is active, the Battery Saver row shows it underneath.
 
+### Sleep After
+
+How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
+
 ### HyperSleep
 
 On (default): sleep uses almost no battery; wake the console with the **power button**. Off: **Start** wakes it too, but sleep uses more battery. For the lid see [Open Lid to Wake](Settings-System.md#open-lid-to-wake).
 
-### Press Power to Sleep
+## POWER BUTTON
 
-On (default): a short press on the power button puts the console to sleep; hold it for the power menu. Off: the power button opens the power menu.
+### Power Button
+
+What a short press on the power button does. Holding it always opens the power menu.
+
+- <span class="v11">1.1</span> **Sleep** (default), **Power Off** or **Power Menu**.
+- In 1.0 the row is called **Press Power to Sleep**: on (default) sleeps, off opens the power menu.
 
 ### Hold Power to Turn On
 
 <span class="v11">1.1</span> How long to hold the power button to turn the console on (default 512 ms). Shorter starts sooner; longer avoids starting it by accident.
 
-### Sleep After
-
-How long the console waits without any button press before it sleeps (1 minute to 2 hours), or **Off**. It never sleeps while music or a video plays, or during an update. A game stays exactly where it was.
-
 ## BATTERY
 
 ### Charge
 
-Battery level and whether it is charging. "No battery" when the console runs without one, for example as a TV box.
+Battery level and whether it is charging. nuubOS works the level out from the battery's voltage and learns your battery over time, so it gets better after a few full runs. "No battery" when the console runs without one, for example as a TV box.
 
 ### Battery Health
 

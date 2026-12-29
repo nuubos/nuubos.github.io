@@ -70,7 +70,7 @@ If your console freezes or restarts on its own, turn Fast Startup off first.
 
 Only on consoles with a lid. Off (default): closing the lid uses HyperSleep, and only the power button wakes the console. On: opening the lid wakes it, but sleep with the lid closed uses more battery.
 
-<span class="v11">1.1</span> After 3 hours with the lid closed the console moves to HyperSleep by itself; from then on, wake it with the power button.
+<span class="v11">1.1</span> After 1 hour with the lid closed the console moves to HyperSleep by itself; from then on, wake it with the power button.
 
 ### Power HDMI Adapters
 

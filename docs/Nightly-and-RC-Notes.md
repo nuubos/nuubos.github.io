@@ -11,6 +11,39 @@ Stable versions: [Release Notes](Release-Notes.md).
 
 ## 1.1 "Beacon"
 
+### 1.1.0 RC 1 (29 December 2026)
+
+Welcome to the first release candidate of nuubOS 1.1 "Beacon"! It fixes what you reported on Nightly 5 and brings a few things you asked for. From here to 1.1 it is all about fixing.
+
+**New**
+
+- Continue Last Game at Start: turn the console on and you are back in your game. Off by default, in Settings, Gaming.
+- Power Button: choose if it puts the console to sleep, turns it off or shows the power menu. In Settings, Power.
+- L1 and R1 move a page at a time in Files, Find a Game, Game Details and more.
+- One on-screen keyboard: the same buttons do the same thing everywhere.
+- Settings are better organized, on the console and in Web Administration.
+- With the lid closed, HyperSleep now starts after 1 hour.
+- Theme Studio: share whole themes in one file, go back to earlier versions, and see your own games while you design.
+- The heaviest games in PPSSPP are smoother.
+- Covers and game details take much less space on the card.
+- Beacon has its own little game. Can you find it?
+
+**Fixed**
+
+- RG28XX: the screen that stayed black should now show a picture. I don't have this console, so please tell me how it goes.
+- Saves: a full card or a power cut no longer damages the save you already had, and the console tells you when it can't save.
+- Battery percentage: right after a charge, no more jumps, closer to the truth while you play, and the same inside ports and apps.
+- SD card: a damaged one is repaired when possible, and you are told when it can't be read.
+- A slow second SD card no longer empties your games for a moment at every start.
+- Bluetooth controllers that stopped connecting are paired again by themselves when you put them in pairing mode.
+- Fast forward with Vulkan keeps its speed, and going back to the default video driver works.
+- Ports with thousands of files start, and more ports open and draw correctly.
+- No more green or white flash or crackle at the start, and the sound is ready sooner.
+- Switch User is back in the Quick Menu on every page.
+- Turning Syncthing off and on again no longer opens the setup guide.
+
+Thank you for every report and every battery log. Something odd? Tell me on Discord or GitHub.
+
 ### 1.1.0 nightly 5 (27 December 2026)
 
 Welcome to the fifth nightly of nuubOS 1.1 "Beacon"! This one is about speed: the whole graphics stack has been rewritten, and nuubOS and your games now go straight to the screen, with nothing in between.

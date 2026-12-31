@@ -11,6 +11,36 @@ Stable versions: [Release Notes](Release-Notes.md).
 
 ## 1.1 "Beacon"
 
+### 1.1.0 RC 2 (31 December 2026)
+
+Welcome to the second release candidate of nuubOS 1.1 "Beacon"! It fixes what you reported on RC1 and adds a few things that were ready. If no big problem comes up, this one becomes 1.1, so please give it a good try.
+
+**New**
+
+- Direct Network: play netplay with a friend without a router. One console makes the Wi-Fi network, the other joins with a 6-digit code. You find it in Netplay.
+- USB Wi-Fi and Bluetooth adapters, for the consoles that have no wireless inside. I don't have one to try, so please tell me how yours goes.
+- Automatic Save can be turned off for one game or for a whole system.
+- Tilt games can be played with the left stick.
+
+**Fixed**
+
+- Get Metadata for All Games saves covers and details as it finds them. If you stop it, you keep what it found.
+- Ports made with LÖVE that stopped with a shader error now start.
+- Waking from HyperSleep: no more green flash, LED blink or pop from the speaker.
+- RG35XX Plus, H, SP and 2024: the washed-out lines on the screen after a wake should be gone. Please tell me if you still see them.
+- The power button is no longer ignored right after a wake.
+- With Quick Menu on Sleep, the menu is already there when the console falls asleep, so it no longer pops up after the wake.
+- Restart and Power Off no longer wait for Syncthing.
+- The Wi-Fi icon and the clock are right when the console starts with Wi-Fi off.
+- RetroArch shows the same battery level as the top bar.
+- Games opened from search or joined over netplay show their cover and title while they start.
+- Arcade BIOS files are no longer listed as games.
+- BIOS files in the vice folder are found, and PICO-8 Splore follows your PICO-8 controls.
+- Two graphics driver faults, and sound fixes in Flycast.
+- RG35XX H: a more accurate battery percentage.
+
+Thank you for every report and every battery log. Something odd? Tell me on Discord or GitHub.
+
 ### 1.1.0 RC 1 (29 December 2026)
 
 Welcome to the first release candidate of nuubOS 1.1 "Beacon"! It fixes what you reported on Nightly 5 and brings a few things you asked for. From here to 1.1 it is all about fixing.

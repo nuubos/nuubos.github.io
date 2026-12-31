@@ -30,6 +30,10 @@ automatically. The next time you press confirm on the game, it continues from th
 newest state. To start fresh, hold confirm on the game → **Start from the
 Beginning**. <span class="v11">1.1</span> In Start Game, the top face button deletes a save.
 
+<span class="v11">1.1</span> **Automatic Save** can be turned off for one game (Game Settings) or
+for a whole system (System Settings): a plain start then begins from the beginning, and
+leaving the game saves nothing by itself.
+
 Saves and states belong to the user who plays: every user has their own.
 
 ## Game settings
@@ -180,6 +184,19 @@ Play together on two consoles on the same Wi-Fi network:
 
 Both consoles need the same game file (nuubOS matches it by file name) and the same
 emulator. Netplay over the Internet is not supported yet.
+
+### Direct Network
+
+<span class="v11">1.1</span> No router around? One console can be the Wi-Fi network for the other:
+
+1. On the first console, **Netplay** → **Create Direct Network**. It shows a name and a
+   6-digit code.
+2. On the second console, open **Netplay**, choose that name and type the code.
+3. Host the game on one console and join it from the other, as above. If the game is not
+   in the list yet, choose **Search Again**.
+
+When you are done, **Close Direct Network**: both consoles go back to your usual Wi-Fi by
+themselves. While it is open, the other console can only reach your game, nothing else.
 
 ## Games on more discs
 

@@ -18,7 +18,7 @@ safe, or back it up, so you can go back to it.
 ## 1. Download
 
 Use the download buttons on the [home page](https://nuubos.github.io/): **1.0** if you want
-the stable version, **1.1 RC 1** if you like to try new things first
+the stable version, **1.1 RC 2** if you like to try new things first
 ([what is the difference?](Releases.md#channels)). You get one file ending in
 `-anbernic-h700.img.xz`, the same for every console.
 

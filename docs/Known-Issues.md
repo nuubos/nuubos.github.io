@@ -13,8 +13,8 @@ What is known not to work in nuubOS. Fixes arrive first in the 1.1 "Beacon"
 
 ## Devices
 
-- RG28XX: no picture in 1.0. 1.1 RC 1 has a fix, not confirmed on a console yet:
-  tell me if you try it ([#50](https://github.com/nuubos/nuubOS/issues/50)).
+- RG28XX: no picture in 1.0. Fixed in 1.1 since RC 1
+  ([#50](https://github.com/nuubos/nuubOS/issues/50)).
 - RG34XX SP: on some units Wi-Fi does not connect.
 - RG35XX SP: once, after a whole night of sleep, the console woke with no sound and a
   frozen game. If it happens to you, create a diagnostic report before restarting.

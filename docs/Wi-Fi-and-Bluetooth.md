@@ -37,6 +37,11 @@ pairing mode and choose it.
 
 ## USB
 
+<span class="v11">1.1</span> On a console with no wireless inside (RG28XX, RG35XX 2024), USB Wi-Fi and
+Bluetooth adapters work too, if their chip is a common one (many Realtek and MediaTek
+models). This is new and not tried on a real adapter yet:
+[tell me](https://discord.gg/VHfUANfVvX) how yours goes.
+
 USB keyboards, controllers and drives work through the USB-C port with an OTG
 adapter or hub. USB drives appear in Files and can be ejected from Files or
 **Settings → System → Storage → Removable Media**.

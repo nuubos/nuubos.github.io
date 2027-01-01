@@ -11,6 +11,31 @@ Stable versions: [Release Notes](Release-Notes.md).
 
 ## 1.1 "Beacon"
 
+### 1.1.0 RC 3 (1 January 2027)
+
+Welcome to the third release candidate of nuubOS 1.1 "Beacon"! I planned to go straight to 1.1, but the Vulkan graphics driver got a big update, and I'd like you to try it on your console first.
+
+**New**
+
+- Pocket Native uses Vulkan by default, with nuubOS's own driver: smoother in heavy scenes. If you already chose a video driver, your choice stays.
+- Your own bezels: put PNG bezels or RetroArch overlays in the bezels folder and choose them per game or per system. muOS packs work as they are.
+- Shaders made for muOS work too, with Vulkan and OpenGL.
+- Any game hotkey can be turned off.
+- Save states show which emulator made them, and open with that one.
+- With Syncthing on, a game's details tell you if its saves are in sync.
+
+**Fixed**
+
+- Get Metadata from a game's details: the cover now shows up right away.
+- Resume no longer loads an old state over a newer save.
+- Wi-Fi and Bluetooth errors, like a wrong password, are shown in your language.
+- USB File Transfer no longer gets stuck if the connection drops during a copy.
+- Small stability fixes in the Vulkan driver.
+
+After the update, the first start of some games takes a little longer while they prepare their shaders again. It happens only once.
+
+Happy new year, and thank you for every report! Something odd? Tell me on Discord or GitHub.
+
 ### 1.1.0 RC 2 (31 December 2026)
 
 Welcome to the second release candidate of nuubOS 1.1 "Beacon"! It fixes what you reported on RC1 and adds a few things that were ready. If no big problem comes up, this one becomes 1.1, so please give it a good try.

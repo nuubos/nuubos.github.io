@@ -14,8 +14,8 @@ update themselves over Wi-Fi: see [Updates](Updates.md).
 | | |
 |---|---|
 | **Stable** | **1.0.0 "Atlas"**: the first stable release. [What's new](Release-Notes.md#100-atlas) |
-| **Release candidate** | **1.1 "Beacon" RC 2** (`1.1.0-rc.2`): it becomes 1.1 if no big problem comes up. [What's new](Nightly-and-RC-Notes.md#110-rc-2-31-december-2026) |
-| **Nightly** | **1.1 "Beacon" nightly 5** (`1.1.0-nightly.20261227`), older than RC 2. [What's new](Nightly-and-RC-Notes.md#110-nightly-5-27-december-2026) · [Nightly Builds](Nightly-Builds.md) |
+| **Release candidate** | **1.1 "Beacon" RC 3** (`1.1.0-rc.3`): it becomes 1.1 if no big problem comes up. [What's new](Nightly-and-RC-Notes.md#110-rc-3-1-january-2027) |
+| **Nightly** | **1.1 "Beacon" nightly 5** (`1.1.0-nightly.20261227`), older than RC 3. [What's new](Nightly-and-RC-Notes.md#110-nightly-5-27-december-2026) · [Nightly Builds](Nightly-Builds.md) |
 
 Download the file ending in `-anbernic-h700.img.xz` and follow
 [Installation](Installation.md). One image works on every

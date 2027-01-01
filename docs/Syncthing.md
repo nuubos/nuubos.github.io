@@ -46,6 +46,12 @@ opens:
 5. **Accept the folders** on the other device. On a computer that several consoles
    use, add each console to the existing nuubOS folders.
 
+## Are my saves in sync?
+
+<span class="v11">1.1</span> A game's details and **Start Game** tell you whether its saves have reached your other
+devices, are still waiting for one, or when they were last in sync. Look there before you
+switch console.
+
 ## Good to know
 
 - **Use the same profile name on every console.** Each profile has its own folders,

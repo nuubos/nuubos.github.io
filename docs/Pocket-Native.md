@@ -66,7 +66,8 @@ Things to try, in Pocket Native's menu:
 - **Settings → Speed → Frame cap**: nuubOS starts at 60 fps. 30 can be steadier in heavy games.
 
 In nuubOS, **Game Details → Game Settings → Video Driver** chooses how the game draws.
-**Auto** is OpenGL ES, the smoother one in our tests. Vulkan works too.
+**Auto** is Vulkan, the smoother one in our tests (up to 1.1 RC 2 it was OpenGL ES). If a
+game looks wrong, try **OpenGL**.
 
 ## Good to know
 

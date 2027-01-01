@@ -34,11 +34,14 @@ Where the game sits when it does not fill the screen: **Top**, **Center** (defau
 
 A decorative frame around games that do not fill the whole screen.
 
+<span class="v11">1.1</span> You can also add [your own bezels](Playing-Games.md#your-own-bezels) and choose one for a
+game or a system.
+
 ### CRT Effect
 
 Soft scanlines, like an old TV, for the consoles that were played on TVs. On by default in 1.0, off by default in 1.1.
 
-<span class="v11">1.1</span> For handheld consoles there is an **LCD Grid** filter: choose it in Game Settings or System Settings → **Video Filter**.
+<span class="v11">1.1</span> For handheld consoles there is an **LCD Grid** filter: choose it in Game Settings or System Settings → **Video Filter**. [Your own shaders](Playing-Games.md#your-own-shaders) are there too.
 
 ### Performance Overlay
 

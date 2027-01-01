@@ -30,6 +30,9 @@ automatically. The next time you press confirm on the game, it continues from th
 newest state. To start fresh, hold confirm on the game → **Start from the
 Beginning**. <span class="v11">1.1</span> In Start Game, the top face button deletes a save.
 
+<span class="v11">1.1</span> Every save state remembers the emulator that made it. If you change a game's emulator,
+the older states stay in the list with the name of theirs, and open with that one.
+
 <span class="v11">1.1</span> **Automatic Save** can be turned off for one game (Game Settings) or
 for a whole system (System Settings): a plain start then begins from the beginning, and
 leaving the game saves nothing by itself.
@@ -54,6 +57,7 @@ Game Details → **Game Settings** changes one game only:
 - **Video Filter**: sharp, smooth or pixel; systems that were played on a TV use the
   CRT Effect when it is on. <span class="v11">1.1</span> **LCD Grid** imitates a handheld's screen, and
   [your own shaders](#your-own-shaders) are listed here too.
+- <span class="v11">1.1</span> **Bezels**: on, off or one of [your own](#your-own-bezels), for this game only.
 - <span class="v11">1.1</span> **Video Driver**: **Vulkan** (default) answers the buttons faster. Choose
   **OpenGL** if a game looks wrong.
 - **Emulation Accuracy** (Nintendo DS, Dreamcast): Fast, the default, or Accurate /
@@ -110,9 +114,49 @@ few columns on each side.
 
 ### Your own shaders
 
-<span class="v11">1.1</span> Copy RetroArch shader presets into the `shaders` folder of the internal storage:
-`.slangp` files for Vulkan, `.glslp` files for OpenGL. They appear in **Video Filter**,
-after the ones of nuubOS. Heavy shaders can slow a game down.
+<span class="v11">1.1</span> A shader changes how the picture looks: an old TV, a handheld's screen, softer
+pixels. You can add your own:
+
+1. Open the console's files from your PC ([Remote Access](Remote-Access.md)), or use
+   **Files** in Web Administration.
+2. Copy the shader into the **`shaders`** folder of the internal storage. If it comes with
+   more files or folders, copy them all and keep them together.
+3. On the console, open **Game Details → Game Settings → Video Filter** and choose it: it
+   is after the filters of nuubOS. For every game of a system, do the same in **System
+   Settings**.
+
+| File | Works with |
+|---|---|
+| `.slangp` (RetroArch) | Video Driver **Vulkan**, the default |
+| `.glslp` (RetroArch) | Video Driver **OpenGL** |
+| `.frag` (muOS) | Both |
+
+A shader is missing from the list? It is probably made for the other Video Driver. Heavy
+shaders can slow a game down: if that happens, choose a lighter one.
+
+### Your own bezels
+
+<span class="v11">1.1</span> A bezel is the frame around the game. You can use your own images, or a pack made
+for muOS or RetroArch:
+
+1. Open the console's files from your PC ([Remote Access](Remote-Access.md)), or use
+   **Files** in Web Administration.
+2. Copy the images into the **`bezels`** folder of the internal storage. For a pack, copy
+   its folders as they are (`640x480`, `720x720`...).
+3. On the console, open **Game Details → Game Settings → Bezels** and choose one. For every
+   game of a system, do the same in **System Settings**.
+
+What works:
+
+- **PNG images** with a transparent hole where the game shows, in the shape of your
+  screen: 640x480, 720x480 or 720x720, for example.
+- **Packs made for muOS**. Only the bezels that fit your screen are listed.
+- **RetroArch overlays**: the `.cfg` file together with its images.
+- **See-through images** that cover the picture, like an LCD grid. They look best with the
+  **Sharp** filter.
+
+A bezel is missing from the list? Its shape is not the one of your screen. On PSP and
+Dreamcast, bezels show around the picture only, so an image that covers it does nothing.
 
 ## Nintendo DS
 

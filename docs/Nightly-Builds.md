@@ -9,7 +9,7 @@ ready. They are for curious testers: new features arrive here first, and so do n
 bugs. If you want things calm and stable, stay on the
 [current stable release](Releases.md).
 
-Right now the newest test version is **1.1 "Beacon" RC 2**. Consoles on the Nightly or RC
+Right now the newest test version is **1.1 "Beacon" RC 3**. Consoles on the Nightly or RC
 channel get it by themselves. If no big problem comes up, it becomes 1.1.
 
 ## Join the nightlies

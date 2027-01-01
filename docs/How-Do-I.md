@@ -121,6 +121,12 @@ Plug them in, or pair Bluetooth headphones in **Settings → Connectivity → Bl
 
 In a game, **Menu + L2**. <span class="v11">1.1</span> It also works in menus and in ports. Screenshots are in your user's `screenshots` folder.
 
+### Use my own bezels or shaders
+
+<span class="v11">1.1</span> Copy them into the `bezels` or `shaders` folder of the console, then choose them in
+**Game Settings**. Packs made for muOS work too. Step by step:
+[bezels](Playing-Games.md#your-own-bezels), [shaders](Playing-Games.md#your-own-shaders).
+
 ### Make the text bigger
 
 <span class="v11">1.1</span> **Settings → Display & Audio → Text Size.**

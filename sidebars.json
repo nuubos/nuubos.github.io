@@ -221,6 +221,11 @@
           "type": "doc",
           "id": "Standalone-Emulators",
           "label": "Standalone Emulators"
+        },
+        {
+          "type": "doc",
+          "id": "Pocket-Native",
+          "label": "Pocket Native (3DS)"
         }
       ]
     },

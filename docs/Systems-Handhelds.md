@@ -16,6 +16,7 @@ Portable consoles, from the Game Boy to the PSP.
 | Game Boy Color | `gbc`<br><sub>also gameboycolor</sub> | **Gambatte** · mGBA | gbc, zip | [Optional](BIOS-Files.md#optional) |
 | Game Boy Advance | `gba`<br><sub>also gameboyadvance</sub> | **mGBA** · arqGBA (1.1) | gba, zip | [Optional](BIOS-Files.md#optional) |
 | Nintendo DS | `nds`<br><sub>also ds, nintendods</sub> | **melonDS-nuubOS** | nds, zip | [Optional](BIOS-Files.md#optional) |
+| Nintendo 3DS <span class="v11">1.1</span> | `3ds` | **Pocket Native** | Games built on a PC: [Pocket Native](Pocket-Native.md) | — |
 | Virtual Boy | `virtualboy`<br><sub>also vb</sub> | **Beetle VB** | vb, zip | — |
 | Game Gear | `gamegear`<br><sub>also gg, gear, segagamegear</sub> | **Genesis Plus GX** · PicoDrive | gg, zip | [Optional](BIOS-Files.md#optional) |
 | PlayStation Portable | `psp`<br><sub>also playstationportable</sub> | **PPSSPP-nuubOS** (1.1: PPSSPP standalone) | iso, cso, chd, pbp | — |
